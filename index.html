@@ -1,271 +1,657 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>GrowthDesk — Done-for-you tools for small businesses</title><meta name="description" content="Review replies, content packs, statement conversion and AI visibility audits. Free sample first, flat pricing, no contracts.">
-<style>:root{
-  --cream:#fff6e9; --cream2:#ffefdb; --paper:#fffdf8;
-  --cobalt:#2447e0; --cobalt-dark:#1a34b4; --cobalt-soft:#e3e9ff; --cobalt-tint:#eef2ff;
-  --ink:#1c2340; --muted:#5a6080; --line:rgba(36,71,224,.14);
-  --freebg:#ffe9a8; --freeink:#6b4e00;
-  --shadow:0 14px 34px rgba(36,71,224,.10),0 3px 10px rgba(28,35,64,.05);
-  --font:ui-rounded,"SF Pro Rounded","Nunito",-apple-system,"Segoe UI",Roboto,sans-serif;
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GrowthDesk — Done-for-you services for small businesses</title>
+<meta name="description" content="GrowthDesk: done-for-you review replies, Facebook content packs, bank statement conversion and AI visibility audits. Free sample first, flat pricing, cancel anytime.">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#111110">
+<link rel="canonical" href="https://raw.githack.com/Aniket-twp/aaa/main/index.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23111110'/%3E%3Cpolyline points='16,42 27,31 35,37 48,20' fill='none' stroke='%23FF4D00' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpolyline points='38,20 48,20 48,30' fill='none' stroke='%23FF4D00' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<meta property="og:type" content="website"><meta property="og:site_name" content="GrowthDesk">
+<meta property="og:title" content="GrowthDesk — Small jobs. Serious growth.">
+<meta property="og:description" content="Review replies, content packs, statement conversion and AI visibility audits. Free sample first, flat pricing, no contracts.">
+<meta property="og:url" content="https://raw.githack.com/Aniket-twp/aaa/main/index.html">
+<meta name="twitter:card" content="summary">
+<style>
+/* GrowthDesk v9 — soft rounded system:
+   kinetic type hero · 60-30-10 color · 4/8 spacing · hairline grid
+   motion: <300ms micro, 300-700 transitions, cinematic hero only */
+:root{
+--paper:#F7F5EF;--paper2:#EFEBE0;--ink:#111110;--ink2:#1B1B19;--muted:#5F5C54;
+--line:rgba(17,17,16,.14);--line2:rgba(17,17,16,.28);--accent:#FF4D00;--white:#fff;
+--serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+--sans:-apple-system,"Helvetica Neue",Helvetica,Arial,"Segoe UI",sans-serif;
+--mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+--ease:cubic-bezier(.22,1,.36,1);--ease2:cubic-bezier(.33,1,.68,1);
+--s1:4px;--s2:8px;--s3:12px;--s4:16px;--s6:24px;--s8:32px;--s12:48px;--s16:64px;--s24:96px;--s32:128px;
 }
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;overflow-x:clip;scroll-padding-top:96px;scroll-padding-bottom:120px}
-body{margin:0;overflow-x:clip;font-family:var(--font);color:var(--ink);line-height:1.62;padding-bottom:132px;
-  background:
-    radial-gradient(560px 380px at 88% -60px,rgba(36,71,224,.13),transparent 65%),
-    radial-gradient(520px 360px at -120px 340px,rgba(255,190,92,.28),transparent 65%),
-    radial-gradient(640px 420px at 110% 62%,rgba(36,71,224,.09),transparent 65%),
-    linear-gradient(180deg,var(--cream),#fffaf1 42%,var(--cream2));}
-a{color:inherit}
-section{scroll-margin-top:96px;scroll-margin-bottom:120px}
-.wrap{width:min(900px,100% - 32px);margin-inline:auto;min-width:0}
-/* pill nav */
-nav{position:sticky;top:12px;z-index:50;width:min(900px,100% - 24px);margin:12px auto 0;display:flex;align-items:center;gap:6px;
-  padding:8px 8px 8px 16px;border-radius:999px;background:rgba(255,253,248,.88);backdrop-filter:blur(16px);
-  border:1.5px solid var(--line);box-shadow:var(--shadow)}
-.logo{display:flex;align-items:center;gap:10px;font-weight:700;text-decoration:none;margin-right:auto;font-size:18px;letter-spacing:-.01em;white-space:nowrap}
-.mark{width:36px;height:36px;flex:0 0 auto;border-radius:50%;background:var(--cobalt);color:#fff;display:grid;place-items:center;font-weight:700;box-shadow:0 6px 14px rgba(36,71,224,.35)}
-nav a.link{text-decoration:none;padding:9px 14px;border-radius:999px;font-size:14px;font-weight:600;color:var(--muted)}
-nav a.link:hover{background:var(--cobalt-soft);color:var(--cobalt-dark)}
-/* pill buttons */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:52px;padding:13px 24px;border-radius:999px;
-  text-decoration:none;font-weight:700;border:2px solid transparent;cursor:pointer;font-size:15px;font-family:inherit;
-  text-align:center;overflow-wrap:anywhere;
-  transition:transform .25s cubic-bezier(.22,1,.36,1),box-shadow .25s,background .25s}
-.btn:hover{transform:translateY(-2px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden}
+::selection{background:var(--ink);color:var(--paper)}
+.wrap{max-width:1280px;margin:0 auto;padding:0 32px}
+.mono{font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:500}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:var(--paper);padding:12px 18px;z-index:300}
+.skip:focus{left:12px;top:12px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+#progress{position:fixed;top:0;left:0;height:2px;width:100%;background:var(--accent);transform:scaleX(0);transform-origin:left;z-index:250}
+section[id],div[id]{scroll-margin-top:88px}
+/* nav — Linear restraint */
+header{position:sticky;top:0;z-index:100;background:rgba(247,245,239,.85);backdrop-filter:blur(16px) saturate(1.4);border-bottom:1px solid var(--line)}
+.bar{display:flex;justify-content:space-between;align-items:center;padding:16px 0;transition:padding .4s var(--ease)}
+header.scrolled .bar{padding:10px 0}
+.logo{font-weight:800;letter-spacing:-.03em;font-size:20px;text-decoration:none;color:var(--ink);display:inline-flex;align-items:center;gap:8px}
+.logo-mark{width:34px;height:34px;flex:none;display:block}
+nav.main{display:flex;align-items:center}
+nav.main a{color:var(--ink);text-decoration:none;font-size:13.5px;font-weight:600;margin-left:32px;position:relative;padding:6px 0}
+nav.main a:not(.nav-cta)::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:100%;background:var(--accent);transform:scaleX(0);transform-origin:right;transition:transform .35s var(--ease)}
+nav.main a:not(.nav-cta):hover::after{transform:scaleX(1);transform-origin:left}
+.nav-cta{background:var(--ink);color:var(--paper)!important;padding:11px 20px!important;border-radius:999px;transition:background .25s,transform .25s var(--ease)}
+.nav-cta:hover{background:var(--accent);transform:translateY(-1px)}
+/* hero — kinetic type, one sentence, one action */
+.hero{padding:var(--s24) 0 0;position:relative}
+.hero-top{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;padding-bottom:var(--s12);border-bottom:1px solid var(--line)}
+.hero-top .mono{color:var(--muted)}
+.hero-top .mono b{color:var(--accent);font-weight:500}
+h1{font-size:clamp(56px,10.5vw,152px);line-height:.92;letter-spacing:-.04em;font-weight:800;padding:var(--s16) 0 var(--s12)}
+h1 .line{display:block;overflow:hidden;padding-bottom:.1em;margin-bottom:-.1em}
+h1 .line>span{display:block;transform:translateY(110%);animation:rise 1.05s var(--ease) forwards}
+h1 .line:nth-child(2)>span{animation-delay:.12s}
+h1 .line:nth-child(3)>span{animation-delay:.24s}
+@keyframes rise{to{transform:none}}
+h1 .serif{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.025em}
+h1 .dot{color:var(--accent)}
+.rotator{display:inline-block;white-space:nowrap;position:relative}
+.rotator .word{display:inline-block;transition:opacity .3s var(--ease2),transform .3s var(--ease2),filter .3s var(--ease2)}
+.rotator .word.out{opacity:0;transform:translateY(-.18em);filter:blur(5px)}
+.rotator .word.in{animation:wordIn .55s var(--ease)}
+@keyframes wordIn{from{opacity:0;transform:translateY(38%)}to{opacity:1;transform:none}}
+.hero-row{display:grid;grid-template-columns:1fr 1fr;gap:var(--s16);align-items:start;padding-bottom:var(--s16)}
+.hero-lede{font-size:clamp(19px,2vw,23px);line-height:1.45;letter-spacing:-.01em;max-width:560px}
+.hero-lede strong{font-weight:700}
+.hero-side p{color:var(--muted);font-size:15.5px;max-width:420px}
+.fade-up{opacity:0;transform:translateY(20px);animation:fadeUp .9s var(--ease) forwards}
+.d1{animation-delay:.5s}.d2{animation-delay:.65s}.d3{animation-delay:.8s}
+@keyframes fadeUp{to{opacity:1;transform:none}}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:var(--s8)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font-weight:700;font-size:15px;padding:17px 30px;border-radius:999px;transition:transform .25s var(--ease),background .25s,box-shadow .25s;will-change:transform}
+.btn-ink{background:var(--ink);color:var(--paper)}
+.btn-ink:hover{background:var(--accent);box-shadow:0 14px 34px rgba(255,77,0,.28)}
+.btn-ghost{border:1.5px solid var(--ink);color:var(--ink)}
+.btn-ghost:hover{background:var(--white);transform:translateY(-2px)}
 .btn:active{transform:scale(.97)}
-.btn.primary{background:var(--cobalt);color:#fff;box-shadow:0 10px 22px rgba(36,71,224,.30)}
-.btn.primary:hover{background:var(--cobalt-dark)}
-.btn.ghost{background:var(--paper);border-color:var(--line);color:var(--cobalt-dark)}
-.btn.ghost:hover{border-color:var(--cobalt);background:var(--cobalt-tint)}
-/* hero — friendly single column */
-.hero{padding:52px 0 30px;text-align:center}
-.pill{display:inline-flex;align-items:center;gap:6px;padding:8px 15px;border-radius:999px;background:var(--paper);
-  border:1.5px solid var(--line);font-size:13px;font-weight:700;line-height:1.35;color:var(--cobalt-dark);overflow-wrap:anywhere}
-.pill.free{background:var(--freebg);color:var(--freeink);border-color:transparent}
-.pill.soft{background:var(--cobalt-tint);border-color:transparent}
-h1{font-size:clamp(38px,11vw,84px);line-height:1.02;letter-spacing:-.025em;font-weight:700;margin:22px 0 16px}
-h1 .accent{color:var(--cobalt)}
-.lede{font-size:clamp(17px,4.4vw,20px);color:var(--muted);max-width:600px;margin:0 auto 28px;font-weight:500}
-.hero-cta{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
-.hero-cta .btn{min-height:58px;padding-inline:30px;font-size:16px}
-.fan{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:40px auto 10px;max-width:820px}
-.tile{border-radius:32px;padding:22px 12px 18px;text-decoration:none;background:var(--paper);border:1.5px solid var(--line);
-  box-shadow:var(--shadow);display:flex;flex-direction:column;align-items:center;gap:8px;min-width:0;
-  transition:transform .3s cubic-bezier(.22,1,.36,1),border-color .3s}
-.tile:hover{transform:translateY(-5px);border-color:var(--cobalt)}
-.tile>span:first-child{width:56px;height:56px;border-radius:50%;background:var(--cobalt-soft);display:grid;place-items:center;font-size:27px;line-height:1}
-.tile:nth-child(2)>span:first-child{background:#ffe9c4}
-.tile:nth-child(3)>span:first-child{background:#d9f2e4}
-.tile:nth-child(4)>span:first-child{background:#ffe0e6}
-.tile b{display:block;font-size:17px;letter-spacing:-.01em}
-.tile .pill{font-size:12.5px;padding:6px 12px}
-.hand{font-family:"Segoe Script","Bradley Hand",cursive;font-size:19px;color:var(--cobalt);transform:rotate(-2deg);display:inline-block;margin-top:6px}
-.stats{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:24px}
-/* sections — single-column flow */
-.sec{padding:50px 0 6px}
-.sec-head{text-align:center;margin-bottom:26px}
-h2{font-size:clamp(34px,8vw,54px);line-height:1.05;letter-spacing:-.025em;font-weight:700;margin:16px 0 10px}
-.sec-head p{color:var(--muted);max-width:540px;margin:0 auto;font-weight:500}
-.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
-#services .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-.card{background:var(--paper);border:1.5px solid var(--line);border-radius:32px;padding:28px;box-shadow:var(--shadow);
-  display:flex;flex-direction:column;min-width:0;overflow-wrap:anywhere}
-.svc-top{display:flex;justify-content:space-between;align-items:center;gap:10px}
-.icon{width:58px;height:58px;flex:0 0 auto;border-radius:50%;background:var(--cobalt-soft);display:grid;place-items:center;font-size:28px}
-.s2 .icon{background:#ffe9c4}.s3 .icon{background:#d9f2e4}.s4 .icon{background:#ffe0e6}
-h3{font-size:29px;letter-spacing:-.02em;margin:16px 0 8px;font-weight:700;line-height:1.15}
-.card p{color:var(--muted);margin:14px 0;font-weight:500}
-.card .pill.soft{align-self:flex-start}
-.feats{list-style:none;padding:0;margin:4px 0 18px;display:grid;gap:8px}
-.feat{width:100%;justify-content:flex-start;border-radius:999px;padding:10px 16px;background:var(--cobalt-tint);
-  border-color:transparent;color:var(--ink);font-weight:600;text-align:left}
-.price{font-size:clamp(32px,7vw,40px);font-weight:700;letter-spacing:-.025em;margin-top:auto;color:var(--cobalt-dark);line-height:1.1}
-.price small{font-size:15px;color:var(--muted);font-weight:600}
-.svc .free{align-self:flex-start;margin:10px 0 18px}
-.actions{display:flex;gap:9px;flex-wrap:wrap}
-.actions .btn{flex:1 1 auto;min-width:0}
-/* steps + guarantee: one friendly column */
-.steps{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
-.num{width:56px;height:56px;border-radius:50%;background:var(--cobalt);color:#fff;display:grid;place-items:center;
-  font-size:24px;font-weight:700;box-shadow:0 8px 18px rgba(36,71,224,.30)}
-/* pay / form column */
-.paygrid{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
-.qr{width:min(300px,80vw);aspect-ratio:1;background:#fff;border:1.5px solid var(--line);border-radius:32px;padding:16px;margin:18px auto;display:block}
-.qr img{width:100%;height:100%;object-fit:contain;display:block}
-.center{text-align:center}
-.center .pill{align-self:center}
-form{display:grid;gap:14px;margin-top:18px;text-align:left}
-label{font-size:14px;font-weight:700;display:block;margin-bottom:7px;padding-left:16px}
-input,select{width:100%;min-height:56px;border-radius:999px;border:1.5px solid var(--line);padding:13px 20px;
-  font:inherit;font-weight:500;background:#fff;color:var(--ink);appearance:none}
-input:focus,select:focus{outline:3px solid var(--cobalt-soft);border-color:var(--cobalt)}
-.paybtns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:16px}
-#upiId{font-size:15px;padding:10px 18px}
-/* faq + policies */
-details{background:var(--paper);border:1.5px solid var(--line);border-radius:32px;padding:6px 24px;margin-bottom:12px;box-shadow:var(--shadow)}
-summary{cursor:pointer;font-weight:700;padding:16px 0;min-height:52px}
-summary::marker{color:var(--cobalt)}
-details p{color:var(--muted);font-weight:500}
-.contact a{font-weight:700;color:var(--cobalt-dark);overflow-wrap:anywhere}
-/* phone-first sticky dock */
-.dock{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(10px + env(safe-area-inset-bottom));z-index:60;
-  display:flex;gap:4px;padding:6px;border-radius:999px;background:rgba(255,253,248,.92);backdrop-filter:blur(16px);
-  border:1.5px solid var(--line);box-shadow:0 16px 36px rgba(36,71,224,.22);max-width:calc(100vw - 16px)}
-.dock a{text-decoration:none;padding:10px 14px;border-radius:999px;font-size:14px;font-weight:700;white-space:nowrap;color:var(--ink)}
-.dock a:hover{background:var(--cobalt-soft)}
-.dock a.cta{background:var(--cobalt);color:#fff;box-shadow:0 8px 18px rgba(36,71,224,.32)}
-footer{padding:46px 0 36px;text-align:center;color:var(--muted);font-weight:500}
-footer a{margin:0 8px;font-weight:600}
-.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s cubic-bezier(.22,1,.36,1),transform .7s cubic-bezier(.22,1,.36,1)}
+/* stats — concrete numbers first screen */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:2px solid var(--ink)}
+.stat{padding:28px 24px 32px;border-right:1px solid var(--line);transition:background .3s}
+.stat:last-child{border-right:0}
+.stat:hover{background:var(--white)}
+.stat .n{font-family:var(--serif);font-size:clamp(42px,4.8vw,68px);line-height:1;letter-spacing:-.02em}
+.stat .n sup{color:var(--accent);font-size:.45em}
+.stat .l{margin-top:12px;color:var(--muted)}
+/* marquee */
+.marquee{background:var(--ink);color:var(--paper);overflow:hidden;padding:15px 0;margin-top:var(--s16)}
+.marquee-track{display:flex;width:max-content;animation:scroll 32s linear infinite}
+.marquee:hover .marquee-track{animation-play-state:paused}
+.marquee span{white-space:nowrap;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:13px;padding-right:16px}
+.marquee b{color:var(--accent);font-family:var(--serif);font-style:italic;text-transform:none;font-size:16px;letter-spacing:0}
+@keyframes scroll{to{transform:translateX(-50%)}}
+/* sections — 128 rhythm */
+section{padding:var(--s32) 0 0}
+.sec-head{display:grid;grid-template-columns:1.4fr 1fr;gap:var(--s16);align-items:end;margin-bottom:var(--s16)}
+.sec-head .mono{color:var(--accent);display:block;margin-bottom:20px}
+h2{font-size:clamp(40px,5.6vw,76px);line-height:.98;letter-spacing:-.035em;font-weight:800}
+h2 .serif{font-family:var(--serif);font-style:italic;font-weight:400}
+.sec-head>p{color:var(--muted);font-size:16.5px;max-width:400px;justify-self:end}
+.reveal{opacity:0;transform:translateY(32px);transition:opacity .85s var(--ease),transform .85s var(--ease)}
 .reveal.in{opacity:1;transform:none}
-@media(max-width:760px){
-  nav a.link{display:none}
-  #services .grid{grid-template-columns:minmax(0,1fr)}
-  .fan{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .hero{padding-top:38px}
-  .card{padding:24px 22px}
-  .actions .btn{flex:1 1 100%}
-  .dock a{padding:12px 12px;font-size:13px}
+/* services — editorial index rows */
+.svc{border-top:2px solid var(--ink)}
+.svc-row{position:relative;display:grid;grid-template-columns:96px 1.2fr 1fr 260px;gap:40px;align-items:start;padding:48px 24px;border-bottom:1px solid var(--line);overflow:hidden;isolation:isolate;transition:color .4s var(--ease)}
+.svc-row::before{content:"";position:absolute;inset:0;background:var(--ink);transform:translateY(101%);transition:transform .5s var(--ease);z-index:-1}
+.svc-row:hover{color:var(--paper)}
+.svc-row:hover::before{transform:none}
+.svc-num{font-family:var(--mono);font-size:13px;letter-spacing:.1em;padding-top:10px}
+.svc-num b{color:var(--accent);font-weight:500}
+.svc-row h3{font-size:clamp(32px,3.8vw,50px);letter-spacing:-.035em;line-height:1;font-weight:800;transition:transform .5s var(--ease)}
+.svc-row:hover h3{transform:translateX(8px)}
+.who{margin-top:12px;opacity:.6}
+.svc-desc{opacity:.85;font-size:15.5px}
+.svc-desc ul{list-style:none;margin-top:18px}
+.svc-desc li{padding:8px 0;border-top:1px solid var(--line);font-size:14px;display:flex;gap:10px}
+.svc-row:hover .svc-desc li{border-color:rgba(247,245,239,.22)}
+.svc-desc li::before{content:"→";color:var(--accent);font-weight:700}
+.svc-buy{text-align:right}
+.svc-price{font-family:var(--serif);font-size:44px;line-height:1.05;letter-spacing:-.02em}
+.svc-price small{font-family:var(--sans);font-size:13px;opacity:.65}
+.svc-free{margin-top:14px;font-weight:700;font-size:13.5px}
+.svc-free::before{content:"● ";color:var(--accent);font-size:10px;vertical-align:2px}
+.btn-pay{display:inline-flex;align-items:center;margin-top:18px;padding:13px 24px;border-radius:999px;border:1.5px solid currentColor;text-decoration:none;color:inherit;font-weight:700;font-size:14px;opacity:.5;cursor:not-allowed}
+/* samples — bento */
+.samples{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.sample{border:1.5px solid var(--ink);border-radius:20px;padding:32px;min-height:380px;display:flex;flex-direction:column;background:var(--white);transition:transform .45s var(--ease),box-shadow .45s var(--ease)}
+.sample:nth-child(2){background:var(--paper2)}
+.sample:nth-child(3){background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.sample:hover{transform:translateY(-8px);box-shadow:0 24px 48px rgba(17,17,16,.14)}
+.sample .tag{color:var(--accent);margin-bottom:20px}
+.sample h3{font-family:var(--serif);font-style:italic;font-weight:400;font-size:31px;line-height:1.12;margin-bottom:20px}
+.quote{border-left:3px solid var(--line2);padding-left:14px;font-size:14.5px;opacity:.85;margin-bottom:14px}
+.quote.reply{border-color:var(--accent);opacity:1}
+.stars{letter-spacing:3px;color:var(--accent)}
+.sample ul{list-style:none;font-size:14.5px}
+.sample li{padding:9px 0;border-top:1px solid var(--line)}
+.sample:nth-child(3) li{border-color:rgba(247,245,239,.22)}
+.sample .foot{margin-top:auto;padding-top:22px;font-size:13.5px;opacity:.72}
+.score{font-family:var(--serif);font-size:80px;line-height:1}
+.scorebar{height:10px;border:1.5px solid var(--paper);border-radius:99px;margin:16px 0 12px;overflow:hidden}
+.scorebar i{display:block;height:100%;width:0;background:var(--accent);border-radius:99px;transition:width 1.4s var(--ease) .2s}
+.in .scorebar i{width:38%}
+/* how */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);border:2px solid var(--ink);border-radius:24px;overflow:hidden;background:var(--white)}
+.step{padding:44px 36px 48px;border-right:1px solid var(--line);transition:background .3s}
+.step:last-child{border-right:0}
+.step:hover{background:var(--paper)}
+.step .big{font-family:var(--serif);font-style:italic;font-size:88px;line-height:1;color:transparent;-webkit-text-stroke:1.5px var(--ink)}
+.step .big b{color:var(--accent);-webkit-text-stroke:0;font-style:normal}
+.step h3{font-size:23px;letter-spacing:-.02em;margin:24px 0 10px}
+.step p{color:var(--muted);font-size:15px}
+/* guarantee — full bleed ink */
+.guarantee{background:var(--ink);color:var(--paper);margin-top:var(--s32);padding:var(--s24) 0}
+.guarantee .mono{color:var(--accent)}
+.guarantee blockquote{font-family:var(--serif);font-size:clamp(32px,4.6vw,58px);line-height:1.16;letter-spacing:-.015em;max-width:1000px;margin-top:28px}
+.guarantee blockquote em{color:var(--accent)}
+.guarantee p{color:rgba(247,245,239,.7);max-width:680px;margin-top:30px;font-size:16.5px}
+/* trust */
+.trust{display:grid;grid-template-columns:repeat(4,1fr);border-top:2px solid var(--ink)}
+.trust-item{padding:36px 28px 40px 0;border-bottom:1px solid var(--line);transition:padding-left .35s var(--ease)}
+.trust-item:hover{padding-left:12px}
+.trust-item svg{width:30px;height:30px;stroke:var(--accent);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;margin-bottom:18px}
+.trust-item b{display:block;font-size:18px;letter-spacing:-.01em;margin-bottom:8px}
+.trust-item p{color:var(--muted);font-size:14.5px}
+/* QR — scan to chat / scan to pay */
+.qr-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.qr-card{border:2px solid var(--ink);border-radius:24px;padding:40px;display:grid;grid-template-columns:1fr 220px;gap:36px;align-items:center;background:var(--white);transition:transform .45s var(--ease),box-shadow .45s var(--ease)}
+.qr-card:hover{transform:translateY(-6px);box-shadow:0 24px 48px rgba(17,17,16,.13)}
+.qr-card.dark{background:var(--ink);color:var(--paper)}
+.qr-card .mono{color:var(--accent)}
+.qr-card h3{font-size:clamp(28px,3vw,38px);letter-spacing:-.03em;line-height:1.05;margin:16px 0 12px}
+.qr-card h3 .serif{font-family:var(--serif);font-style:italic;font-weight:400}
+.qr-card p{color:var(--muted);font-size:15px}
+.qr-card.dark p{color:rgba(247,245,239,.7)}
+.qr-frame{background:var(--white);border:1.5px solid var(--line2);border-radius:16px;padding:14px;aspect-ratio:1;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.qr-frame svg{width:100%;height:100%;display:block}
+.qr-frame img{width:100%;height:100%;object-fit:contain;display:block}
+.qr-link{display:inline-flex;margin-top:22px;font-weight:700;font-size:14.5px;color:inherit;text-decoration:none;border-bottom:2px solid var(--accent);padding-bottom:2px;transition:color .25s}
+.qr-link:hover{color:var(--accent)}
+/* faq / policies */
+details{border-bottom:1px solid var(--line)}
+details:first-of-type{border-top:2px solid var(--ink)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:28px 6px;font-size:clamp(19px,2.4vw,26px);font-weight:700;letter-spacing:-.02em;transition:padding-left .3s var(--ease)}
+summary:hover{padding-left:14px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:var(--serif);font-style:italic;font-size:34px;font-weight:400;color:var(--accent);flex:none;transition:transform .35s var(--ease)}
+details[open] summary::after{transform:rotate(45deg)}
+.acc-body{max-height:0;overflow:hidden;transition:max-height .5s var(--ease)}
+.acc-body>p{color:var(--muted);padding:0 6px 30px;max-width:780px;font-size:16px}
+.policy-body{color:var(--muted);font-size:15px;padding:0 6px 32px;max-width:840px}
+.policy-body h3{color:var(--ink);font-size:16px;margin:22px 0 6px}
+.policy-body ul{padding-left:20px;margin:8px 0}.policy-body li{margin:5px 0}
+.policy-body strong{color:var(--ink)}
+.policies{padding-bottom:var(--s24)}
+/* about/contact */
+.split{display:grid;grid-template-columns:1.2fr 1fr;gap:72px}
+.split .mono{color:var(--accent);display:block;margin-bottom:20px}
+.split p{color:var(--muted);font-size:17px;margin-bottom:18px;max-width:620px}
+.split p strong{color:var(--ink)}
+.contact-card{background:var(--ink);color:var(--paper);border-radius:24px;padding:42px;transition:transform .45s var(--ease)}
+.contact-card:hover{transform:translateY(-6px)}
+.contact-card .mono{color:var(--accent)}
+.contact-card a{color:var(--paper);text-decoration:none;border-bottom:1px solid rgba(247,245,239,.35)}
+.contact-card a:hover{color:var(--accent);border-color:var(--accent)}
+.contact-card dl{margin-top:10px}
+.contact-card dt{font-family:var(--mono);font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;opacity:.55;margin-top:20px}
+.contact-card dd{font-size:17px;font-weight:600;margin-top:4px}
+/* footer */
+footer{background:var(--ink);color:var(--paper);padding:72px 0 0;overflow:hidden}
+footer nav{display:flex;gap:28px;flex-wrap:wrap;margin-bottom:64px}
+footer nav a{color:rgba(247,245,239,.72);text-decoration:none;font-size:13.5px;font-weight:600;transition:color .25s}
+footer nav a:hover{color:var(--accent)}
+.foot-big{font-size:clamp(58px,11.8vw,172px);font-weight:800;letter-spacing:-.045em;line-height:.9;white-space:nowrap}
+.foot-big em{font-family:var(--serif);font-style:italic;font-weight:400}
+.foot-big .dot{color:var(--accent)}
+.foot-meta{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:28px 0 36px;color:rgba(247,245,239,.52);font-size:13px;border-top:1px solid rgba(247,245,239,.14);margin-top:40px}
+/* responsive */
+@media(max-width:1024px){
+.svc-row{grid-template-columns:72px 1fr 220px;gap:28px}
+.svc-desc{grid-column:2/4}
+.qr-card{grid-template-columns:1fr 190px;padding:32px}
 }
-@media(max-width:420px){
-  .wrap{width:calc(100% - 24px)}
-  nav{width:calc(100% - 16px);top:8px;margin-top:8px;padding:6px 6px 6px 10px;gap:4px}
-  nav a.link{display:none}
-  nav .btn{min-height:44px;padding:10px 13px!important;font-size:13.5px;white-space:nowrap;flex:0 0 auto}
-  .tile{padding:18px 8px 14px}
-  .paybtns{grid-template-columns:minmax(0,1fr)}
-  .dock{max-width:calc(100vw - 12px);gap:2px;padding:5px}
-  .dock a{padding:11px 7px;font-size:12px}
-  .dock a.cta{padding-inline:11px}
-  .logo{font-size:15px;gap:7px}
-  .mark{width:32px;height:32px}
+@media(max-width:768px){
+.wrap{padding:0 20px}
+nav.main a:not(.nav-cta){display:none}
+.nav-cta{min-height:44px;display:inline-flex;align-items:center;margin-left:0}
+.logo{min-height:44px}
+.hero{padding-top:var(--s16)}
+.hero-top{padding-bottom:var(--s8)}
+h1{font-size:clamp(46px,14vw,76px);padding:var(--s12) 0 var(--s8)}
+.hero-row,.sec-head,.split{grid-template-columns:1fr;gap:28px}
+.sec-head>p{justify-self:start}
+.cta-row{flex-direction:column;align-items:stretch}
+.btn{min-height:54px}
+.stats{grid-template-columns:1fr 1fr}
+.stat{padding:22px 16px;border-bottom:1px solid var(--line)}
+.stat:nth-child(even){border-right:0}
+section{padding-top:var(--s24)}
+.sec-head{margin-bottom:var(--s12)}
+.svc-row{grid-template-columns:48px 1fr;gap:16px 18px;padding:36px 4px}
+.svc-desc,.svc-buy{grid-column:2;text-align:left}
+.svc-row:hover h3{transform:none}
+.samples,.steps,.qr-grid{grid-template-columns:1fr}
+.sample{min-height:0;padding:26px}
+.step{border-right:0;border-bottom:1px solid var(--line);padding:32px 26px}
+.step:last-child{border-bottom:0}
+.trust{grid-template-columns:1fr 1fr}
+.trust-item{padding:28px 18px 30px 0}
+.trust-item:hover{padding-left:0}
+.qr-card{grid-template-columns:1fr;padding:30px;gap:26px}
+.qr-frame{max-width:260px;margin:0 auto;width:100%}
+.guarantee{margin-top:var(--s24);padding:var(--s16) 0}
+summary{min-height:58px;padding:22px 2px}
+summary:hover{padding-left:2px}
+.contact-card{padding:30px}
+footer nav a{min-height:44px;display:inline-flex;align-items:center}
+.foot-big{white-space:normal;font-size:clamp(54px,17vw,88px)}
 }
-@media(max-width:390px){
-  nav{width:calc(100% - 12px)}
-  .logo{font-size:14px;gap:6px}
-  .mark{width:30px;height:30px}
-  nav .btn{padding:9px 11px!important;font-size:13px}
-  .dock{gap:1px;padding:4px;max-width:calc(100vw - 8px)}
-  .dock a{padding:10px 6px;font-size:11.5px}
-  .dock a.cta{padding-inline:9px}
-  h1{font-size:38px}
+@media(max-width:480px){
+.trust{grid-template-columns:1fr}
+.wrap{padding:0 16px}
+h1{font-size:clamp(42px,13.5vw,60px)}
+.stat .n{font-size:40px}
+.svc-price{font-size:36px}
 }
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
-/* v15 restore v9 black/orange/cream, no arch clipping */
-:root{--cream:#F7F5EF;--cream2:#EFEBE0;--paper:#FFFDF8;--cobalt:#FF4D00;--cobalt-dark:#E04400;--cobalt-soft:#FFE9DD;--cobalt-tint:#FFF4EC;--ink:#111110;--muted:#5F5C54;--line:rgba(17,17,16,.14);--freebg:#FFE9DD;--freeink:#8a2a00;--shadow:0 18px 40px rgba(17,17,16,.10),0 3px 10px rgba(17,17,16,.05)}
-body{background:linear-gradient(180deg,#F7F5EF,#FFF8EE 45%,#EFEBE0)}
-.mark{background:#111110;color:#FF4D00;box-shadow:0 8px 18px rgba(17,17,16,.3)}
-.btn.primary{background:#FF4D00;box-shadow:0 10px 22px rgba(255,77,0,.32)}
-.btn.primary:hover{background:#E04400}
-h1 .accent{color:#FF4D00}
-.card{overflow:visible}
-.svc{border-radius:36px}
-.svc.s2,.svc.s3{background:#111110;color:#FFF8EE;border-color:#111110}
-.svc.s2 p,.svc.s3 p{color:rgba(255,248,238,.72)}
-.svc.s2 .feat,.svc.s3 .feat{background:rgba(255,255,255,.09);color:#FFF8EE}
-.svc.s2 .price,.svc.s3 .price{color:#fff}
-.svc.s2 .price small,.svc.s3 .price small{color:rgba(255,248,238,.65)}
-.svc.s2 .pill.soft,.svc.s3 .pill.soft{background:rgba(255,255,255,.12);color:#FFF8EE}
-.svc.s2 .btn.ghost,.svc.s3 .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.35)}
-.svc.s4{background:#FFE9DD;border-color:rgba(255,77,0,.18)}
-.price{overflow-wrap:anywhere;white-space:normal}
-.svc-top .pill{flex:0 0 auto}
-.icon{background:#FFE9DD}
-.num{background:#111110;color:#FF4D00}
-.dock a.cta{background:#FF4D00}
-summary::marker{color:#FF4D00}
-input:focus,select:focus{outline-color:#FFE9DD;border-color:#FF4D00}
-</style></head><body id="top">
-<nav aria-label="Main"><a class="logo" href="#top"><span class="mark">↗</span>GrowthDesk</a>
-<a class="link" href="#services">Services</a><a class="link" href="#sample">Sample work</a><a class="link" href="#how">How it works</a><a class="link" href="#faq">FAQ</a>
-<a class="btn primary" style="min-height:44px;padding:10px 18px" href="https://wa.me/919405732640?text=Hi%20Aniket%2C%20I%20want%20my%20free%20GrowthDesk%20sample.%20My%20business%20is%3A%20" target="_blank" rel="noopener noreferrer">Free sample →</a></nav>
-<header class="hero wrap"><span class="pill">✦ Small jobs · Serious growth · India</span>
-<h1>Small jobs.<br><span class="accent">Serious growth.</span></h1>
-<p class="lede">Review replies, content packs, statement conversion and AI visibility audits — done for you, flat pricing, no contracts. Every service starts with a free sample.</p>
-<div class="hero-cta"><a class="btn primary" href="#tap">Get my free sample →</a><a class="btn ghost" href="#services">See services ↓</a></div>
-<div class="fan"><a class="tile" href="https://wa.me/919405732640?text=Hi%20Aniket%2C%20I%20want%20my%2010%20free%20ReplyDesk%20replies.%20My%20business%20is%3A%20" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">💬</span><b>ReplyDesk</b><span class="pill">₹999/month</span></a><a class="tile" href="https://wa.me/919405732640?text=Hi%20Aniket%2C%20I%20want%20my%20free%207-day%20PagePack.%20My%20page%20is%3A%20" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">🗓️</span><b>PagePack</b><span class="pill">₹999 to ₹2,499 one-time</span></a><a class="tile" href="https://wa.me/919405732640?text=Hi%20Aniket%2C%20I%20want%20my%20free%20LedgerLine%20conversion." target="_blank" rel="noopener noreferrer"><span aria-hidden="true">🧾</span><b>LedgerLine</b><span class="pill">₹499/month</span></a><a class="tile" href="https://wa.me/919405732640?text=Hi%20Aniket%2C%20I%20want%20my%20free%201-page%20AEO%20audit.%20My%20business%20is%3A%20" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">🤖</span><b>AEO Audit</b><span class="pill">$99 to $499/month</span></a></div><span class="hand">tap a tile, or start free ↓</span>
-<div class="stats"><span class="pill">⚡ 48h free sample</span><span class="pill">🗓️ 30 days of content</span><span class="pill">🤖 25 AI prompts checked</span><span class="pill">₹499 starting price</span></div></header>
-<main class="wrap">
-<section class="sec" id="services"><div class="sec-head reveal"><span class="pill">✦ Services</span><h2>Four services. Zero fluff.</h2><p>Pick one, get the free sample, then decide. Flat prices stated upfront — no setup fee, no surprise add-ons.</p></div>
-<div class="grid"><article class="card svc s1"><div class="svc-top"><span class="icon" aria-hidden="true">💬</span><span class="pill">01</span></div>
-        <h3>ReplyDesk</h3><span class="pill soft">For clinics, salons & restaurants</span><p>Every Google review answered in your voice — with your service and city in the reply, so new customers find you.</p>
-        <ul class="feats"><li><span class="pill feat">✓ All reviews replied within 48 hours</span></li><li><span class="pill feat">✓ Negative reviews handled with a fix and an invite back</span></li><li><span class="pill feat">✓ Monthly summary of ratings and themes</span></li></ul>
-        <div class="price">₹999<small>/month</small></div><span class="pill free">✓ Start free — 10 replies on us</span>
-        <div class="actions"><a class="btn primary paybtn" href="upi://pay?pa=9405732640@ybl&pn=ANIKET%20DILIP%20BORUDE&cu=INR&am=999&tn=GrowthDesk%20ReplyDesk">Tap to pay ₹999 →</a><a class="btn ghost" href="https://wa.me/919405732640?text=Hi%20Aniket%2C%20I%20want%20my%2010%20free%20ReplyDesk%20replies.%20My%20business%20is%3A%20" target="_blank" rel="noopener noreferrer">Free sample</a></div></article><article class="card svc s2"><div class="svc-top"><span class="icon" aria-hidden="true">🗓️</span><span class="pill">02</span></div>
-        <h3>PagePack</h3><span class="pill soft">For Facebook page owners</span><p>A full month of ready-to-post content for your page: photo captions, debate posts and 60-second reel scripts.</p>
-        <ul class="feats"><li><span class="pill feat">✓ 30 days of captions with comment-driving questions</span></li><li><span class="pill feat">✓ Daily debate posts and reel scripts</span></li><li><span class="pill feat">✓ Written for your niche, in plain English</span></li></ul>
-        <div class="price">₹999 to ₹2,499<small> one-time</small></div><span class="pill free">✓ Start free — 7-day pack on us</span>
-        <div class="actions"><a class="btn primary paybtn" href="upi://pay?pa=9405732640@ybl&pn=ANIKET%20DILIP%20BORUDE&cu=INR&am=999&tn=GrowthDesk%20PagePack">Pay ₹999 →</a><a class="btn primary paybtn" href="upi://pay?pa=9405732640@ybl&pn=ANIKET%20DILIP%20BORUDE&cu=INR&am=2499&tn=GrowthDesk%20PagePack%20Pro">Pay ₹2,499 →</a><a class="btn ghost" href="https://wa.me/919405732640?text=Hi%20Aniket%2C%20I%20want%20my%20free%207-day%20PagePack.%20My%20page%20is%3A%20" target="_blank" rel="noopener noreferrer">Free sample</a></div></article><article class="card svc s3"><div class="svc-top"><span class="icon" aria-hidden="true">🧾</span><span class="pill">03</span></div>
-        <h3>LedgerLine</h3><span class="pill soft">For CAs & bookkeepers</span><p>Bank statements converted to clean Excel / Tally-ready sheets — checked totals, no manual typing.</p>
-        <ul class="feats"><li><span class="pill feat">✓ Date, description, debit and credit separated</span></li><li><span class="pill feat">✓ Totals reconciled against the statement</span></li><li><span class="pill feat">✓ Your files stay private, deleted after delivery</span></li></ul>
-        <div class="price">₹499<small>/month</small></div><span class="pill free">✓ Start free — first conversion on us</span>
-        <div class="actions"><a class="btn primary paybtn" href="upi://pay?pa=9405732640@ybl&pn=ANIKET%20DILIP%20BORUDE&cu=INR&am=499&tn=GrowthDesk%20LedgerLine">Tap to pay ₹499 →</a><a class="btn ghost" href="https://wa.me/919405732640?text=Hi%20Aniket%2C%20I%20want%20my%20free%20LedgerLine%20conversion." target="_blank" rel="noopener noreferrer">Free sample</a></div></article><article class="card svc s4"><div class="svc-top"><span class="icon" aria-hidden="true">🤖</span><span class="pill">04</span></div>
-        <h3>AEO Audit</h3><span class="pill soft">For agencies & local brands</span><p>Customers now ask ChatGPT who to buy from. We check whether AI names you or your competitors — then fix the gap.</p>
-        <ul class="feats"><li><span class="pill feat">✓ 25 buyer prompts checked across AI engines</span></li><li><span class="pill feat">✓ Competitor comparison and fix list</span></li><li><span class="pill feat">✓ Monthly re-check with a proof report</span></li></ul>
-        <div class="price">$99 to $499<small>/month</small></div><span class="pill free">✓ Start free — 1-page audit on us</span>
-        <div class="actions"><a class="btn primary paybtn" href="https://wa.me/919405732640?text=Hi%20Aniket%2C%20I%20want%20the%20AEO%20Audit.%20Send%20me%20the%20payment%20link." target="_blank" rel="noopener noreferrer">Start on WhatsApp →</a><a class="btn ghost" href="https://wa.me/919405732640?text=Hi%20Aniket%2C%20I%20want%20my%20free%201-page%20AEO%20audit.%20My%20business%20is%3A%20" target="_blank" rel="noopener noreferrer">Free sample</a></div></article></div></section>
-<section class="sec" id="sample"><div class="sec-head reveal"><span class="pill">✦ Sample work</span><h2>See it before you pay.</h2><p>Examples of what lands in your inbox. Your free sample uses your real business.</p></div>
-<div class="grid">
-<article class="card reveal"><span class="pill">ReplyDesk — before &amp; after</span><h3>★★☆☆☆ → answered</h3><p>“Good treatment but waited 40 minutes past my appointment.”</p><p><b>Owner reply:</b> Thank you for telling us, and sorry about the wait. We have added buffer time between appointments at our Hinjawadi dental clinic so this does not repeat. We would love to make your next visit smoother — please mention this reply when you book.</p></article>
-<article class="card reveal"><span class="pill">PagePack — one day</span><h3>Ready to post</h3><ul class="feats"><li><span class="pill feat">📸 Photo caption with a comment-driving question</span></li><li><span class="pill feat">💬 Debate: “KGF 2 or Pushpa 2? Pick one.”</span></li><li><span class="pill feat">🎬 Reel script: 2-second hook, 3 facts, twist, CTA</span></li></ul><p>30 days like this, written for your niche, in plain English.</p></article>
-<article class="card reveal"><span class="pill">LedgerLine — converted</span><h3>Statement → sheet</h3><p>Date, description, debit and credit separated, totals reconciled against the statement, Tally/Excel-ready CSV. Your files stay private and are deleted after delivery.</p></article>
-<article class="card reveal"><span class="pill">AEO Audit — scorecard</span><h3>38/100 visibility</h3><p>Named in 9 of 25 buyer prompts. Top competitor: 18 of 25. Per-engine breakdown, competitor comparison, top 5 fixes, then a monthly proof report.</p></article>
+@media(prefers-reduced-motion:reduce){
+*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+html{scroll-behavior:auto}.reveal,.fade-up{opacity:1;transform:none}
+h1 .line>span{transform:none}.marquee-track{animation:none}#progress{display:none}
+}
+
+/* ===== v9 OBVIOUS ROUNDING: pills, circles, arches, soft cards ===== */
+:root{--r-sm:18px;--r-md:28px;--r-lg:36px;--r-xl:48px;--shadow:0 18px 45px rgba(17,17,16,.10);--shadow-lg:0 30px 70px rgba(17,17,16,.16)}
+body{background:radial-gradient(circle at 88% 4%,rgba(255,77,0,.13) 0 150px,transparent 151px),radial-gradient(circle at -6% 34%,rgba(255,77,0,.08) 0 190px,transparent 191px),var(--paper)}
+/* floating pill nav */
+header{background:transparent;border-bottom:0;backdrop-filter:none;padding:14px 0 0}
+header .bar{background:rgba(255,255,255,.82);backdrop-filter:blur(18px) saturate(1.5);border:1.5px solid rgba(17,17,16,.12);border-radius:999px;padding:10px 12px 10px 24px;box-shadow:0 16px 40px rgba(17,17,16,.10)}
+header.scrolled .bar{padding:7px 9px 7px 22px}
+nav.main a:not(.nav-cta){margin-left:8px;padding:10px 16px;border-radius:999px}
+nav.main a:not(.nav-cta)::after{display:none}
+nav.main a:not(.nav-cta):hover{background:var(--paper2)}
+.logo-mark{filter:drop-shadow(0 6px 14px rgba(17,17,16,.22))}
+/* hero arches + circles */
+.hero{overflow:hidden}
+.hero::before{content:"";position:absolute;right:-130px;top:70px;width:430px;height:560px;border:2px solid rgba(255,77,0,.55);border-radius:999px 999px 36px 36px;transform:rotate(7deg);pointer-events:none}
+.hero::after{content:"";position:absolute;right:72px;top:118px;width:190px;height:190px;border-radius:50%;background:rgba(255,77,0,.14);pointer-events:none}
+.hero .wrap{position:relative;z-index:1}
+.hero-top{border-bottom:0;gap:12px}
+.hero-top .mono,.sec-head .mono,.split .mono{display:inline-flex;align-items:center;background:var(--white);border:1.5px solid rgba(17,17,16,.14);border-radius:999px;padding:10px 16px;box-shadow:0 8px 24px rgba(17,17,16,.06)}
+.sec-head .mono{margin-bottom:24px}
+.stamp{position:absolute;right:26px;top:318px;width:132px;height:132px;z-index:2;filter:drop-shadow(0 16px 28px rgba(17,17,16,.16))}
+.stamp svg{width:100%;height:100%;animation:spin 16s linear infinite}
+.stamp text{font-family:var(--mono);font-size:10.5px;letter-spacing:.24em;font-weight:700;fill:var(--ink)}
+.stamp .core{position:absolute;inset:34px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font-size:28px;font-weight:800}
+@keyframes spin{to{transform:rotate(360deg)}}
+.btn{box-shadow:0 12px 30px rgba(17,17,16,.12)}
+.btn-ghost{background:rgba(255,255,255,.72)}
+/* stats become separate rounded cards */
+.stats{border-top:0;gap:16px}
+.stat{background:var(--white);border:1.5px solid rgba(17,17,16,.10)!important;border-radius:var(--r-lg);padding:30px 26px 34px;box-shadow:var(--shadow);transition:transform .4s var(--ease),box-shadow .4s var(--ease)}
+.stat:hover{transform:translateY(-7px) rotate(-.5deg);box-shadow:var(--shadow-lg)}
+.stat:nth-child(2){border-radius:999px 999px var(--r-lg) var(--r-lg)}
+.stat:nth-child(4){background:var(--ink);color:var(--paper)}
+.stat:nth-child(4) .l{color:rgba(247,245,239,.68)}
+/* pill marquee */
+.marquee{margin:var(--s16) 20px 0;border-radius:999px;padding:17px 0;box-shadow:var(--shadow)}
+/* SERVICES: big soft cards, no more rectangles */
+.svc{border-top:0;display:grid;gap:22px}
+.svc-row{background:var(--white);border:1.5px solid rgba(17,17,16,.10);border-radius:var(--r-lg);padding:46px 44px;box-shadow:var(--shadow);transition:color .4s var(--ease),transform .45s var(--ease),box-shadow .45s var(--ease)}
+.svc-row:nth-child(2){background:#FFF4EC;border-radius:var(--r-lg)}
+.svc-row:nth-child(3){background:#F1EDE2}
+.svc-row:nth-child(4){background:#FFE9DD;border-radius:var(--r-lg)}
+.svc-row.reveal.in:hover{transform:translateY(-8px);box-shadow:var(--shadow-lg);color:var(--paper)}
+.svc-num{width:72px;height:72px;border-radius:50%;background:var(--ink);color:var(--paper);display:flex;align-items:center;justify-content:center;white-space:nowrap;padding:0;font-size:15px;box-shadow:0 12px 28px rgba(17,17,16,.22);transition:transform .5s var(--ease),background .3s}
+.svc-row:hover .svc-num{background:var(--accent);color:#fff;transform:rotate(-10deg) scale(1.07)}
+.svc-num b{color:inherit}
+.who{display:inline-flex;margin-top:16px;background:rgba(17,17,16,.06);border-radius:999px;padding:8px 13px;opacity:1}
+.svc-row:hover .who{background:rgba(247,245,239,.14)}
+.svc-desc li{border-top:0;background:rgba(17,17,16,.045);border-radius:999px;padding:9px 14px;margin-top:8px;align-items:center}
+.svc-row:hover .svc-desc li{background:rgba(247,245,239,.11)}
+.svc-buy{background:rgba(17,17,16,.045);border-radius:var(--r-md);padding:26px}
+.svc-row:hover .svc-buy{background:rgba(247,245,239,.10)}
+.svc-free{display:inline-flex;background:rgba(255,77,0,.12);border-radius:999px;padding:8px 13px}
+.btn-pay{opacity:1;cursor:pointer;background:var(--ink);color:var(--paper);border-color:var(--ink);box-shadow:0 12px 28px rgba(17,17,16,.18)}
+.svc-row:hover .btn-pay{background:var(--accent);border-color:var(--accent);color:#fff}
+/* samples / steps / trust rounded */
+.samples{gap:22px}.sample{border:0;border-radius:var(--r-lg);box-shadow:var(--shadow)}
+.sample:nth-child(1){border-radius:999px 999px var(--r-lg) var(--r-lg);padding-top:58px}
+.sample:nth-child(3){border-radius:var(--r-lg) var(--r-lg) 999px 999px}
+.sample:hover{transform:translateY(-10px) rotate(-.6deg);box-shadow:var(--shadow-lg)}
+.sample .tag{display:inline-flex;align-self:flex-start;background:rgba(255,77,0,.12);border-radius:999px;padding:8px 12px}
+.quote{border-left:0;background:rgba(17,17,16,.05);border-radius:20px;padding:16px}
+.quote.reply{background:rgba(255,77,0,.10)}
+.sample li{border-top:0;background:rgba(255,255,255,.07);border-radius:999px;padding:9px 14px;margin-top:8px}
+.steps{border:0;background:transparent;gap:22px;overflow:visible}
+.step{background:var(--white);border:0!important;border-radius:var(--r-lg);box-shadow:var(--shadow);transition:transform .45s var(--ease),box-shadow .45s var(--ease)}
+.step:nth-child(2){border-radius:999px 999px var(--r-lg) var(--r-lg);padding-top:62px}
+.step:hover{background:var(--white);transform:translateY(-9px);box-shadow:var(--shadow-lg)}
+.step .big{width:104px;height:104px;border:2px solid var(--ink);border-radius:50%;display:grid;place-items:center;font-size:58px}
+.trust{border-top:0;gap:18px}
+.trust-item{background:var(--white);border:0;border-radius:var(--r-md);padding:32px 28px 36px;box-shadow:var(--shadow);transition:transform .4s var(--ease),box-shadow .4s var(--ease)}
+.trust-item:hover{padding-left:28px;transform:translateY(-7px);box-shadow:var(--shadow-lg)}
+.trust-item svg{background:rgba(255,77,0,.12);border-radius:50%;padding:13px;width:58px;height:58px}
+/* guarantee inset rounded panel */
+.guarantee{margin:var(--s32) 20px 0;border-radius:var(--r-xl);box-shadow:var(--shadow-lg);position:relative;overflow:hidden}
+.guarantee::after{content:"";position:absolute;right:-90px;top:-90px;width:280px;height:280px;border:2px solid rgba(255,77,0,.65);border-radius:50%}
+.guarantee .wrap{position:relative;z-index:1}
+.guarantee .mono{display:inline-flex;background:rgba(247,245,239,.10);border-radius:999px;padding:9px 14px}
+/* QR */
+.qr-grid{gap:22px}.qr-card{border:0;border-radius:var(--r-lg);box-shadow:var(--shadow)}
+.qr-card:hover{transform:translateY(-9px);box-shadow:var(--shadow-lg)}
+.qr-card .mono{display:inline-flex;background:rgba(255,77,0,.12);border-radius:999px;padding:8px 12px}
+.qr-frame{border:0;border-radius:var(--r-md);box-shadow:inset 0 0 0 1.5px rgba(17,17,16,.10),0 16px 36px rgba(17,17,16,.12);padding:18px}
+.qr-link{border:1.5px solid currentColor;border-radius:999px;padding:11px 17px}
+/* FAQ + policies as rounded cards */
+details{background:var(--white);border:0!important;border-radius:var(--r-md);margin-bottom:14px;padding:0 24px;box-shadow:0 12px 34px rgba(17,17,16,.07)}
+summary{padding:25px 2px}summary:hover{padding-left:8px}
+summary::after{width:46px;height:46px;border-radius:50%;background:rgba(255,77,0,.13);display:grid;place-items:center;font-size:30px;line-height:1}
+.acc-body>p,.policy-body{padding-left:2px;padding-right:2px}
+/* contact + footer */
+.contact-card{border-radius:var(--r-lg);box-shadow:var(--shadow-lg)}
+.contact-card .mono{display:inline-flex;background:rgba(247,245,239,.10);border-radius:999px;padding:8px 12px}
+footer{border-radius:var(--r-xl) var(--r-xl) 0 0;margin:0 12px}
+footer nav a{background:rgba(247,245,239,.08);border-radius:999px;padding:10px 16px}
+@media(max-width:1024px){.stamp{display:none}.svc-row{grid-template-columns:72px 1fr 230px}}
+@media(max-width:768px){
+header{padding-top:10px}header .bar{padding:8px 8px 8px 18px}header.scrolled .bar{padding:7px 8px 7px 18px}
+.hero::before{right:-210px;top:40px;width:340px;height:460px}.hero::after{right:-40px;top:90px;width:140px;height:140px}
+.stats{gap:12px}.stat{border-radius:28px;padding:24px 18px}.stat:nth-child(2){border-radius:999px 999px 28px 28px}
+.marquee{margin-left:12px;margin-right:12px}
+.svc-row{grid-template-columns:58px 1fr;padding:32px 24px;border-radius:32px}
+.svc-row:nth-child(2),.svc-row:nth-child(4){border-radius:32px}
+.svc-num{width:58px;height:58px;font-size:13px}
+.svc-buy{padding:22px}
+.sample,.step,.qr-card{border-radius:32px}
+.sample:nth-child(1){border-radius:999px 999px 32px 32px;padding-top:48px}
+.sample:nth-child(3){border-radius:32px 32px 999px 999px}
+.step:nth-child(2){border-radius:999px 999px 32px 32px}
+.trust-item{padding:28px 24px}.trust-item:hover{padding-left:24px}
+.guarantee{margin-left:12px;margin-right:12px;border-radius:36px}
+details{padding:0 18px;border-radius:24px}
+.contact-card{border-radius:32px}
+footer{margin:0 6px;border-radius:36px 36px 0 0}
+}
+@media(max-width:480px){.svc-row{grid-template-columns:52px 1fr;gap:14px;padding:28px 20px}.svc-num{width:52px;height:52px}.svc-buy{grid-column:1/3}.svc-desc{grid-column:1/3}}
+@media(prefers-reduced-motion:reduce){.stamp svg{animation:none}}
+</style>
+</head>
+<body>
+<div id="progress" aria-hidden="true"></div>
+<a class="skip" href="#services">Skip to services</a>
+<header id="hdr"><div class="wrap bar">
+<a class="logo" href="#" aria-label="GrowthDesk home"><svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#111110"/><polyline points="16,42 27,31 35,37 48,20" fill="none" stroke="#FF4D00" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><polyline points="38,20 48,20 48,30" fill="none" stroke="#FF4D00" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>GrowthDesk</a>
+<nav class="main" aria-label="Primary">
+<a href="#services">Services</a><a href="#samples">Sample work</a><a href="#how">How it works</a><a href="#faq">FAQ</a>
+<a class="nav-cta" href="https://wa.me/919405732640?text=Hi%20Aniket%2C%20I%20want%20my%20free%20GrowthDesk%20sample.%20My%20business%20is%3A%20" target="_blank" rel="noopener">Free sample →</a>
+</nav></div></header>
+<main>
+<div class="hero"><div class="wrap"><div class="stamp" aria-hidden="true"><svg viewBox="0 0 132 132"><defs><path id="stamp-circle" d="M66,66 m-48,0 a48,48 0 1,1 96,0 a48,48 0 1,1 -96,0"/></defs><circle cx="66" cy="66" r="64" fill="#fff"/><text><textPath href="#stamp-circle">FREE SAMPLE • GROWTHDESK • FREE SAMPLE • </textPath></text></svg><span class="core">↓</span></div>
+<div class="hero-top fade-up">
+<span class="mono">Done for you <b>·</b> Flat pricing <b>·</b> India</span>
+<span class="mono">Free sample first — no card, no contract</span>
+</div>
+<h1>
+<span class="line"><span>Small jobs<span class="dot">.</span></span></span>
+<span class="line"><span>Serious <span class="serif">growth.</span></span></span>
+<span class="line"><span><span class="rotator" id="rotator"><span class="word">Review replies.</span></span></span></span>
+</h1>
+<div class="hero-row">
+<p class="hero-lede fade-up d1">Review replies, content packs, statement conversion and AI visibility audits — <strong>done for you, delivered on schedule.</strong> You see the work before you pay anything.</p>
+<div class="hero-side fade-up d2">
+<p>Every service starts with a free sample on your real business. If it is good, you pay a flat price. If not, you walk away with the sample.</p>
+<div class="cta-row">
+<a class="btn btn-ink magnetic" href="https://wa.me/919405732640?text=Hi%20Aniket%2C%20I%20want%20my%20free%20GrowthDesk%20sample.%20My%20business%20is%3A%20" target="_blank" rel="noopener">Get my free sample</a>
+<a class="btn btn-ghost magnetic" href="#services">See services ↓</a>
+</div></div></div>
+<div class="stats fade-up d3">
+<div class="stat"><div class="n"><span data-count="48">0</span><sup>h</sup></div><div class="l mono">Free sample delivery</div></div>
+<div class="stat"><div class="n"><span data-count="30">0</span></div><div class="l mono">Days of content / PagePack</div></div>
+<div class="stat"><div class="n"><span data-count="25">0</span></div><div class="l mono">AI prompts checked / audit</div></div>
+<div class="stat"><div class="n">₹<span data-count="499">0</span></div><div class="l mono">Starting monthly price</div></div>
+</div>
+</div></div>
+<div class="marquee" aria-hidden="true"><div class="marquee-track" id="mq">
+<span>Every review answered <b>—</b> 30 days of content ready <b>—</b> Statements reconciled <b>—</b> Named by AI, not competitors <b>—</b> Free sample first <b>—</b> No contracts <b>—</b> Cancel anytime <b>—</b>&nbsp;</span>
+</div></div>
+<div class="wrap">
+<section id="services">
+<div class="sec-head reveal"><div><span class="mono">01 — Services</span><h2>Four services.<br><span class="serif">Zero fluff.</span></h2></div>
+<p>Pick one, get the free sample, then decide. Flat prices stated upfront — no setup fee, no surprise add-ons.</p></div>
+<div class="svc">
+<article class="svc-row reveal"><div class="svc-num">(<b>01</b>)</div>
+<div><h3>ReplyDesk</h3><p class="who mono">Clinics · Salons · Restaurants</p></div>
+<div class="svc-desc">Every Google review answered in your voice — with your service and city in the reply, so new customers find you.
+<ul><li>All reviews replied within 48 hours</li><li>Negative reviews handled with a fix and an invite back</li><li>Monthly summary of ratings and themes</li></ul></div>
+<div class="svc-buy"><div class="svc-price">₹999<small>/month</small></div><div class="svc-free">10 free replies first</div>
+<a class="btn-pay" href="#scan">Scan QR to pay →</a></div></article>
+<article class="svc-row reveal"><div class="svc-num">(<b>02</b>)</div>
+<div><h3>PagePack</h3><p class="who mono">Facebook page owners</p></div>
+<div class="svc-desc">A full month of ready-to-post content for your page: photo captions, debate posts and 60-second reel scripts.
+<ul><li>30 days of captions with comment-driving questions</li><li>Daily debate posts and reel scripts</li><li>Written for your niche, in plain English</li></ul></div>
+<div class="svc-buy"><div class="svc-price">₹999 to ₹2,499<small> one-time</small></div><div class="svc-free">Free 7-day pack first</div>
+<a class="btn-pay" href="#scan">Scan QR to pay →</a></div></article>
+<article class="svc-row reveal"><div class="svc-num">(<b>03</b>)</div>
+<div><h3>LedgerLine</h3><p class="who mono">CAs · Bookkeepers</p></div>
+<div class="svc-desc">Bank statements converted to clean Excel / Tally-ready sheets — checked totals, no manual typing.
+<ul><li>Date, description, debit and credit separated</li><li>Totals reconciled against the statement</li><li>Your files stay private, deleted after delivery</li></ul></div>
+<div class="svc-buy"><div class="svc-price">₹499<small>/month</small></div><div class="svc-free">One free conversion first</div>
+<a class="btn-pay" href="#scan">Scan QR to pay →</a></div></article>
+<article class="svc-row reveal"><div class="svc-num">(<b>04</b>)</div>
+<div><h3>AEO Audit</h3><p class="who mono">Agencies · Local brands</p></div>
+<div class="svc-desc">Customers now ask ChatGPT who to buy from. We check whether AI names you or your competitors — then fix the gap.
+<ul><li>25 buyer prompts checked across AI engines</li><li>Competitor comparison and fix list</li><li>Monthly re-check with a proof report</li></ul></div>
+<div class="svc-buy"><div class="svc-price">$99 to $499<small>/month</small></div><div class="svc-free">Free 1-page audit first</div>
+<a class="btn-pay" href="#scan">Scan QR to pay →</a></div></article>
 </div></section>
-<section class="sec" id="how"><div class="sec-head reveal"><span class="pill">✦ How it works</span><h2>Three steps. That's it.</h2><p>No calls, no contracts, no setup on your side.</p></div>
+
+<section id="samples" aria-labelledby="samples-h">
+<div class="sec-head reveal"><div><span class="mono">02 — Sample work</span><h2 id="samples-h">Proof, not<br><span class="serif">promises.</span></h2></div>
+<p>Examples of what lands in your inbox. Your free sample uses your real business.</p></div>
+<div class="samples">
+<article class="sample reveal"><div class="tag mono">ReplyDesk · Before / After</div><h3>Google review, answered</h3>
+<div class="quote"><span class="stars" aria-label="2 out of 5 stars">★★☆☆☆</span><br>“Good treatment but waited 40 minutes past my appointment.”</div>
+<div class="quote reply"><strong>Owner reply:</strong> Thank you for telling us, and sorry about the wait. We have added buffer time between appointments at our Hinjawadi dental clinic so this does not repeat. We would love to make your next visit smoother — please mention this reply when you book.</div>
+<div class="foot">Service + city in every reply, so new customers find you.</div></article>
+<article class="sample reveal"><div class="tag mono">PagePack · One day</div><h3>Ready-to-post content</h3>
+<ul><li><strong>Photo post</strong> — caption with a story and a question that drives comments</li>
+<li><strong>Text post</strong> — “KGF 2 or Pushpa 2? Pick one. You cannot pick both.”</li>
+<li><strong>Reel script</strong> — 2-second hook, 3 facts, twist, follow call-to-action</li></ul>
+<div class="foot">30 days like this, written for your niche, in plain English.</div></article>
+<article class="sample reveal"><div class="tag mono">AEO Audit · Scorecard</div><h3>Does AI name you?</h3>
+<div class="score">38<span style="font-size:28px;opacity:.55">/100</span></div>
+<div class="scorebar" role="img" aria-label="Example AI visibility score 38 out of 100"><i></i></div>
+<p style="font-size:14.5px;opacity:.85;margin-bottom:14px">Named in 9 of 25 buyer prompts. Top competitor: 18 of 25.</p>
+<ul><li>Per-engine breakdown: ChatGPT, Perplexity, Gemini</li><li>Competitor comparison</li><li>Top 5 fixes, then a monthly proof report</li></ul></article>
+</div></section>
+
+<section id="how">
+<div class="sec-head reveal"><div><span class="mono">03 — How it works</span><h2>Three steps.<br><span class="serif">That's it.</span></h2></div>
+<p>No calls, no contracts, no setup on your side.</p></div>
 <div class="steps">
-<article class="card reveal"><div class="num">1</div><h3>Free sample</h3><p>Send your business name or page link. You get real sample work — replies, content, a conversion or an audit — before paying.</p></article>
-<article class="card reveal"><div class="num">2</div><h3>You approve</h3><p>If the sample is good, pay by PhonePe/UPI QR or a secure Cashfree link. Cancel anytime.</p></article>
-<article class="card reveal"><div class="num">3</div><h3>We deliver</h3><p>Work lands on the agreed schedule, with a short monthly report so you can see exactly what was done.</p></article></div>
-<article class="card reveal" style="margin-top:16px"><span class="pill">🛡️ Delivery guarantee</span><h3>Missed deadline? That month is free.</h3><p>We do not guarantee rankings, revenue or AI recommendations — nobody honest can. We guarantee delivery: if we miss an agreed deadline or the work does not match your approved sample, that month is free or refunded. You keep everything already delivered.</p></article></section>
-<section class="sec" id="tap"><div class="sec-head reveal"><span class="pill">⚡ One tap</span><h2>Tap. Done.</h2><p>No forms to wrestle, no typing essays. Customer fills 3 fields, we receive a ready lead and reply with the free sample. No calls needed.</p></div>
-<div class="paygrid">
-<article class="card reveal"><span class="pill">💬 Free sample</span><h3>Start in 20 seconds</h3>
-<form id="leadForm"><div><label for="lfBusiness">Business name</label><input id="lfBusiness" name="business" required placeholder="e.g. Smile Dental Clinic, Pune" autocomplete="organization"></div>
-<div><label for="lfService">Service</label><select id="lfService" name="service" required><option value="">Pick a free sample…</option><option>ReplyDesk — 10 free replies</option><option>PagePack — free 7-day pack</option><option>LedgerLine — free conversion</option><option>AEO Audit — free 1-page audit</option><option>Not sure yet</option></select></div>
-<div><label for="lfPhone">Your phone / WhatsApp</label><input id="lfPhone" name="phone" type="tel" inputmode="tel" required pattern="(\+91[\s-]?)?[6-9][0-9]{4}[\s-]?[0-9]{5}" minlength="10" maxlength="15" title="Enter a valid 10-digit Indian mobile number" placeholder="e.g. 98765 43210" autocomplete="tel"></div>
-<button class="btn primary" type="submit" style="min-height:56px">Send — get my free sample →</button>
-<p style="margin:0;font-size:14px">Opens WhatsApp with everything pre-typed. Instant auto-greeting replies first, sample within 48 hours.</p></form></article>
-<article class="card reveal center"><span class="pill">⚡ Tap to pay</span><h3>PhonePe / UPI</h3>
-<p>On phone: tap your service, amount is already filled.<br>On desktop: scan the QR. Payee: <b>ANIKET DILIP BORUDE</b></p>
-<div class="qr"><img alt="PhonePe UPI payment QR code for GrowthDesk" src="data:image/png;base64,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"></div>
-<span class="pill" id="upiId">9405732640@ybl</span>
-<div class="paybtns"><a class="btn primary paybtn" href="upi://pay?pa=9405732640@ybl&pn=ANIKET%20DILIP%20BORUDE&cu=INR&am=999&tn=GrowthDesk%20ReplyDesk">ReplyDesk ₹999</a><a class="btn primary paybtn" href="upi://pay?pa=9405732640@ybl&pn=ANIKET%20DILIP%20BORUDE&cu=INR&am=499&tn=GrowthDesk%20LedgerLine">LedgerLine ₹499</a><a class="btn primary paybtn" href="upi://pay?pa=9405732640@ybl&pn=ANIKET%20DILIP%20BORUDE&cu=INR&am=999&tn=GrowthDesk%20PagePack">PagePack ₹999</a><a class="btn primary paybtn" href="upi://pay?pa=9405732640@ybl&pn=ANIKET%20DILIP%20BORUDE&cu=INR&am=2499&tn=GrowthDesk%20PagePack%20Pro">PagePack ₹2,499</a></div>
-<div class="actions" style="margin-top:12px"><button class="btn ghost" id="copyUpi" type="button">Copy UPI ID</button><a class="btn ghost" href="https://wa.me/919405732640?text=Hi%20GrowthDesk%2C%20I%20just%20paid.%20Sharing%20my%20payment%20screenshot." target="_blank" rel="noopener noreferrer">Confirm on WhatsApp →</a></div>
-</article></div></section>
-<section class="sec" id="faq"><div class="sec-head reveal"><span class="pill">✦ FAQ</span><h2>Straight answers.</h2></div>
-<details><summary>Is this done by AI?</summary><p>AI helps draft, a human checks and edits before anything reaches you or your customers. Negative reviews and anything sensitive are always reviewed by hand.</p></details>
-<details><summary>Do I need to give you my passwords?</summary><p>No. Never share passwords or OTPs with us. ReplyDesk works from your public reviews; if you want replies posted for you, we use official manager access that you can revoke anytime.</p></details>
-<details><summary>How do I pay?</summary><p>On phone, tap a pay button and your UPI app opens with the amount filled. On desktop, scan the PhonePe QR or copy the UPI ID. Cashfree payment links (UPI, cards, net banking) are also available — ask on WhatsApp.</p></details>
-<details><summary>How fast is delivery?</summary><p>Free samples within 48 hours. ReplyDesk replies within 48 hours of each review. PagePack within 3 days. LedgerLine within 24 hours per statement.</p></details>
-<details><summary>What if it does not work for my business?</summary><p>Start with the free sample — that is what it is for. Monthly plans cancel anytime, no lock-in and no exit fee.</p></details></section>
-<section class="sec" id="about"><div class="grid">
-<article class="card reveal"><span class="pill">✦ About us</span><h3>Small team. Done-for-you.</h3><p><b>GrowthDesk</b> is a small, India-based digital services business helping clinics, salons, restaurants, Facebook page owners, accountants and agencies: Google review replies (ReplyDesk), 30-day Facebook content packs (PagePack), bank statement conversion (LedgerLine), and AI visibility audits (AEO Audit).</p><p>All services are delivered digitally. Every service starts with a free sample, pricing is flat, and monthly plans have no lock-in.</p></article>
-<article class="card reveal contact" id="contact"><span class="pill">💬 Say hello</span><h3>One message is enough</h3><p>Your business name and which free sample you want. That's the whole brief.</p>
-<p><span class="pill">Business</span> <b>GrowthDesk</b></p><p><span class="pill">Email</span> <a href="mailto:aniketborude80@gmail.com">aniketborude80@gmail.com</a></p>
-<p><span class="pill">Phone / WhatsApp</span> <a href="https://wa.me/919405732640?text=Hi%20Aniket%2C%20I%20want%20my%20free%20GrowthDesk%20sample." target="_blank" rel="noopener noreferrer">+91 94057 32640</a></p>
-<p><span class="pill">Location</span> India</p><p><span class="pill">Support hours</span> Monday–Saturday, 10 AM–7 PM IST</p></article></div></section>
-<section class="sec" id="policies"><div class="sec-head reveal"><span class="pill">✦ Policies</span><h2>The fine print, plain.</h2></div>
-<details id="terms"><summary>Terms of Service</summary><p>By purchasing any service from GrowthDesk you agree to these terms. Services: ReplyDesk (₹999/month), PagePack (₹999 to ₹2,499 one-time), LedgerLine (₹499/month), AEO Audit ($99 to $499/month). Exact scope is confirmed in writing before payment. Payments by PhonePe/UPI QR or securely through Cashfree (UPI, cards, net banking); monthly plans billed in advance; prices in INR unless marked USD, inclusive of applicable taxes unless stated otherwise. Provide accurate business information; never share passwords or OTPs; use official manager access where posting is needed; you approve samples before publishing. We guarantee delivery, not rankings, revenue, followers or AI recommendations. Monthly plans cancel anytime, effective end of paid month. Liability limited to amount paid in the month the claim arose. Governed by laws of India.</p></details>
-<details id="privacy"><summary>Privacy Policy</summary><p>We collect only what we need to deliver your service and process payment: name, business name, email, phone/WhatsApp, and material you send (reviews, page links, bank statements). Cashfree card/bank details are handled on Cashfree secure pages; UPI payments by your UPI app. We never see or store card numbers, UPI PINs, passwords or OTPs. Your files are used only for your order and deleted after delivery unless you ask us to retain them. We do not sell or rent personal information. Data is shared only with providers needed to run the business or where required by law. Email us anytime to access, correct or delete your information.</p></details>
-<details id="refund"><summary>Refund &amp; Cancellation Policy</summary><p>Every service starts with a free sample. Monthly plans: cancel anytime, service continues to end of paid month; if we miss an agreed deadline or work does not match your approved sample, that month is free or refunded. One-time services: full refund if cancelled before work begins; partial refund based on work completed if started but not delivered. Delivered work is not refundable, but we fix errors free. Approved refunds go to the original payment method within 5–7 business days. Email or WhatsApp us with your payment reference.</p></details>
-<details id="delivery"><summary>Shipping &amp; Delivery Policy</summary><p>All services are digital — nothing is physically shipped, no shipping charges. Free samples within 48 hours. ReplyDesk within 48 hours of each review, monthly summary. PagePack within 3 business days of payment. LedgerLine within 24 hours per statement. AEO Audit first report within 5 business days, monthly proof reports after. Delivery by email, WhatsApp or download link. Delays are communicated in advance and covered by our delivery guarantee.</p></details></section>
+<div class="step reveal"><div class="big">1<b>.</b></div><h3>Free sample</h3><p>Send your business name or page link. You get real sample work — replies, content, a conversion or an audit — before paying.</p></div>
+<div class="step reveal"><div class="big">2<b>.</b></div><h3>You approve</h3><p>If the sample is good, you pay by PhonePe / UPI QR on this page, or through a secure Cashfree payment link. Cancel anytime.</p></div>
+<div class="step reveal"><div class="big">3<b>.</b></div><h3>We deliver</h3><p>Work lands on the agreed schedule, with a short monthly report so you can see exactly what was done.</p></div>
+</div></section>
+</div>
+<div class="guarantee"><div class="wrap">
+<div class="mono reveal">Delivery guarantee</div>
+<blockquote class="reveal">“We don't guarantee rankings or revenue — <em>nobody honest can.</em> We guarantee delivery.”</blockquote>
+<p class="reveal">If we miss an agreed deadline or the work does not match the sample you approved, that month is free or refunded. You keep everything already delivered.</p>
+</div></div>
+<div class="wrap">
+<section id="trust" aria-labelledby="trust-h">
+<div class="sec-head reveal"><div><span class="mono">04 — Why us</span><h2 id="trust-h">Low risk<br><span class="serif">by design.</span></h2></div>
+<p>You see the work before you pay for it.</p></div>
+<div class="trust">
+<div class="trust-item reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><b>Free sample first</b><p>Real work on your business within 48 hours. No card, no commitment.</p></div>
+<div class="trust-item reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3.5 8-7 10-3.5-2-7-5-7-10V6l7-3z"/><path d="m9 12 2 2 4-4"/></svg><b>Delivery guarantee</b><p>Miss an agreed deadline or miss the approved sample, and that month is free or refunded.</p></div>
+<div class="trust-item reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg><b>Flat pricing</b><p>Stated upfront on this page. No setup fee, no surprise add-ons.</p></div>
+<div class="trust-item reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><b>Cancel anytime</b><p>Monthly plans have no lock-in and no exit fee. You keep everything delivered.</p></div>
+</div></section>
+
+<!-- QR: scan to chat / scan to pay via PhonePe UPI (embedded) -->
+<section id="scan" aria-labelledby="scan-h">
+<div class="sec-head reveal"><div><span class="mono">05 — Scan</span><h2 id="scan-h">Point. Scan.<br><span class="serif">Done.</span></h2></div>
+<p>On a phone, one tap. On a desktop, one scan. No forms, no passwords.</p></div>
+<div class="qr-grid">
+<article class="qr-card dark reveal">
+<div><span class="mono">Scan to chat</span>
+<h3>Free sample,<br><span class="serif">on WhatsApp.</span></h3>
+<p>Scan with your phone camera. It opens WhatsApp to +91 94057 32640 with your free-sample message already typed.</p>
+<a class="qr-link" href="https://wa.me/919405732640?text=Hi%20Aniket%2C%20I%20want%20my%20free%20GrowthDesk%20sample.%20My%20business%20is%3A%20" target="_blank" rel="noopener">Or tap here on this phone →</a></div>
+<div class="qr-frame"><svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" role="img" aria-label="WhatsApp QR code" class="segno"><path transform="scale(8)" class="qrline" stroke="#111110" d="M2 2.5h7m2 0h1m3 0h2m3 0h1m2 0h3m2 0h1m2 0h2m1 0h1m1 0h7m-41 1h1m5 0h1m1 0h1m5 0h4m6 0h3m3 0h1m1 0h1m1 0h1m5 0h1m-41 1h1m1 0h3m1 0h1m1 0h1m1 0h2m3 0h4m1 0h3m1 0h2m4 0h1m3 0h1m1 0h3m1 0h1m-41 1h1m1 0h3m1 0h1m1 0h1m2 0h1m3 0h2m3 0h1m1 0h1m1 0h1m3 0h2m1 0h1m2 0h1m1 0h3m1 0h1m-41 1h1m1 0h3m1 0h1m2 0h1m1 0h2m5 0h2m1 0h2m2 0h1m2 0h1m1 0h2m2 0h1m1 0h3m1 0h1m-41 1h1m5 0h1m2 0h2m4 0h3m2 0h1m3 0h3m1 0h2m2 0h1m1 0h1m5 0h1m-41 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-33 1h1m1 0h1m1 0h3m1 0h1m1 0h1m4 0h2m1 0h1m5 0h1m-33 1h1m5 0h1m1 0h1m1 0h6m1 0h4m4 0h1m3 0h1m2 0h3m2 0h3m-40 1h6m1 0h2m2 0h2m3 0h1m2 0h2m2 0h3m1 0h2m1 0h2m1 0h1m2 0h1m-35 1h1m3 0h3m1 0h5m1 0h1m7 0h2m1 0h4m1 0h2m1 0h2m-37 1h5m4 0h1m6 0h1m2 0h1m2 0h1m3 0h1m1 0h1m1 0h3m2 0h3m1 0h2m-41 1h2m2 0h10m1 0h1m2 0h2m2 0h3m2 0h2m1 0h1m3 0h1m4 0h2m-40 1h1m1 0h2m5 0h1m3 0h4m13 0h4m1 0h2m2 0h1m-41 1h2m2 0h1m1 0h1m1 0h4m1 0h2m1 0h1m1 0h1m1 0h1m1 0h3m1 0h2m4 0h2m2 0h1m-37 1h1m1 0h1m2 0h1m1 0h3m2 0h1m1 0h3m1 0h1m1 0h1m2 0h1m4 0h1m4 0h1m1 0h5m-40 1h1m1 0h1m2 0h3m1 0h1m2 0h1m2 0h2m3 0h1m1 0h2m1 0h9m1 0h1m2 0h1m-38 1h2m1 0h2m7 0h3m2 0h7m2 0h3m1 0h6m2 0h2m-41 1h1m2 0h2m1 0h1m1 0h1m1 0h6m1 0h3m3 0h7m1 0h1m3 0h2m1 0h1m1 0h1m-40 1h1m1 0h1m1 0h1m3 0h4m3 0h1m2 0h3m1 0h2m1 0h3m1 0h1m1 0h2m2 0h2m1 0h2m-41 1h4m1 0h2m2 0h1m1 0h1m1 0h1m2 0h1m1 0h1m2 0h2m4 0h1m1 0h1m1 0h1m3 0h1m2 0h1m1 0h1m-41 1h1m1 0h1m1 0h2m1 0h1m2 0h2m2 0h1m1 0h1m5 0h4m1 0h1m2 0h3m1 0h1m1 0h1m-36 1h2m3 0h2m1 0h1m1 0h4m6 0h2m4 0h1m2 0h1m1 0h2m3 0h2m-39 1h3m1 0h2m1 0h1m1 0h2m2 0h3m2 0h1m3 0h1m3 0h3m5 0h1m1 0h1m-37 1h1m3 0h6m1 0h1m1 0h1m1 0h2m1 0h2m2 0h2m2 0h1m1 0h1m1 0h1m1 0h4m1 0h1m-38 1h2m1 0h1m3 0h1m2 0h2m3 0h2m2 0h1m2 0h3m1 0h3m1 0h2m1 0h2m1 0h2m1 0h2m-40 1h2m3 0h2m1 0h2m2 0h3m1 0h2m1 0h3m3 0h3m1 0h1m1 0h2m2 0h1m-35 1h1m5 0h3m1 0h1m5 0h3m3 0h1m5 0h2m1 0h1m1 0h6m-41 1h1m1 0h1m1 0h3m4 0h2m2 0h4m4 0h1m1 0h2m4 0h1m3 0h1m1 0h2m-39 1h1m2 0h1m1 0h1m3 0h2m2 0h1m2 0h1m3 0h1m1 0h1m1 0h1m1 0h1m3 0h3m1 0h4m1 0h2m-41 1h2m1 0h1m1 0h2m3 0h1m5 0h2m2 0h1m1 0h2m1 0h1m1 0h2m1 0h2m1 0h1m1 0h2m1 0h1m1 0h1m-41 1h1m2 0h1m1 0h1m3 0h1m2 0h1m1 0h1m1 0h1m1 0h3m3 0h1m1 0h3m1 0h1m3 0h1m2 0h1m-38 1h1m1 0h1m2 0h3m1 0h7m1 0h1m1 0h2m1 0h1m2 0h1m3 0h2m1 0h8m-32 1h2m1 0h3m2 0h4m2 0h6m4 0h1m3 0h2m1 0h1m-40 1h7m2 0h4m1 0h1m2 0h1m2 0h2m3 0h3m3 0h2m1 0h1m1 0h1m1 0h2m-40 1h1m5 0h1m3 0h3m2 0h6m1 0h1m2 0h1m5 0h2m3 0h2m-38 1h1m1 0h3m1 0h1m7 0h2m1 0h1m3 0h5m1 0h2m1 0h7m2 0h2m-41 1h1m1 0h3m1 0h1m3 0h2m1 0h1m2 0h4m2 0h3m2 0h4m4 0h1m1 0h1m1 0h1m-40 1h1m1 0h3m1 0h1m3 0h1m1 0h1m1 0h2m6 0h1m1 0h1m2 0h3m3 0h5m-38 1h1m5 0h1m4 0h1m4 0h1m1 0h3m7 0h1m1 0h1m5 0h1m1 0h1m1 0h1m-41 1h7m1 0h3m2 0h1m1 0h1m1 0h1m2 0h1m4 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h4"/></svg></div>
+</article>
+<article class="qr-card reveal">
+<div><span class="mono">Scan to pay</span>
+<h3>PhonePe / UPI,<br><span class="serif">scan &amp; pay.</span></h3>
+<p>Scan with PhonePe or any UPI app. Payee name: <b>ANIKET DILIP BORUDE</b>. After paying, send the screenshot on WhatsApp and your work starts.</p>
+<a class="qr-link" href="https://wa.me/919405732640?text=Hi%20Aniket%2C%20I%20just%20paid%20for%20GrowthDesk.%20Sharing%20my%20payment%20screenshot." target="_blank" rel="noopener">Confirm payment on WhatsApp →</a></div>
+<div class="qr-frame">
+<img src="data:image/png;base64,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" alt="PhonePe UPI payment QR code for ANIKET DILIP BORUDE" width="658" height="658">
+</div>
+</article>
+</div></section>
+
+<section id="faq">
+<div class="sec-head reveal"><div><span class="mono">06 — FAQ</span><h2>Questions,<br><span class="serif">straight answers.</span></h2></div></div>
+<details class="reveal"><summary>Is this done by AI?</summary><div class="acc-body"><p>AI helps draft, a human checks and edits before anything reaches you or your customers. Negative reviews and anything sensitive are always reviewed by hand.</p></div></details>
+<details class="reveal"><summary>Do I need to give you my passwords?</summary><div class="acc-body"><p>No. Never share passwords or OTPs with us. ReplyDesk works from your public reviews; if you want replies posted for you, we use official manager access that you can revoke anytime.</p></div></details>
+<details class="reveal"><summary>What if it does not work for my business?</summary><div class="acc-body"><p>Start with the free sample — that is what it is for. Monthly plans cancel anytime, no lock-in and no exit fee.</p></div></details>
+<details class="reveal"><summary>How do I pay?</summary><div class="acc-body"><p>Scan the PhonePe / UPI QR on this page, or pay through a secure Cashfree payment link (UPI, cards and net banking). After paying, send the screenshot on WhatsApp and your work starts.</p></div></details>
+<details class="reveal"><summary>How fast is delivery?</summary><div class="acc-body"><p>Free samples within 48 hours. ReplyDesk replies within 48 hours of each review. PagePack within 3 days. LedgerLine within 24 hours per statement.</p></div></details>
+</section>
+
+<section id="about">
+<div class="split">
+<div class="reveal"><span class="mono">07 — About us</span>
+<h2 style="margin-bottom:28px">Small team.<br><span class="serif">Done-for-you.</span></h2>
+<p><strong>GrowthDesk</strong> is a small, India-based digital services business helping clinics, salons, restaurants, Facebook page owners, accountants and agencies with done-for-you work: Google review replies (ReplyDesk), 30-day Facebook content packs (PagePack), bank statement conversion to Excel/Tally-ready sheets (LedgerLine), and AI visibility audits (AEO Audit).</p>
+<p>All services are delivered digitally. Every service starts with a free sample, pricing is flat and stated upfront on this page, and monthly plans have no lock-in — you can cancel anytime.</p></div>
+<div class="contact-card reveal" id="contact">
+<span class="mono">Contact — one message is enough</span>
+<p style="color:rgba(247,245,239,.72);font-size:15px;margin-top:16px">Your business name and which free sample you want. That's the whole brief.</p>
+<dl>
+<dt>Business</dt><dd>GrowthDesk</dd>
+<dt>Email</dt><dd><a href="mailto:aniketborude80@gmail.com">aniketborude80@gmail.com</a></dd>
+<dt>Phone / WhatsApp</dt><dd><a href="https://wa.me/919405732640?text=Hi%20Aniket%2C%20I%20want%20my%20free%20GrowthDesk%20sample.%20My%20business%20is%3A%20" target="_blank" rel="noopener">+91 94057 32640</a></dd>
+<dt>Location</dt><dd>India</dd>
+<dt>Support hours</dt><dd>Monday–Saturday, 10 AM–7 PM IST</dd>
+</dl></div>
+</div></section>
+
+<section class="policies" aria-label="Policies">
+<div class="sec-head reveal"><div><span class="mono">08 — Policies</span><h2>The fine<br><span class="serif">print.</span></h2></div>
+<p>Terms, privacy, refunds and delivery — written plainly, no legal fog.</p></div>
+<details class="reveal" id="terms"><summary>Terms of Service</summary><div class="acc-body"><div class="policy-body">
+<p>By purchasing any service from GrowthDesk you agree to the following terms.</p>
+<h3>Services</h3><p>We provide digital, done-for-you services as described on this page: ReplyDesk (₹999/month), PagePack (₹999 to ₹2,499 one-time), LedgerLine (₹499/month) and AEO Audit ($99 to $499/month). Exact scope for your plan is confirmed in writing before payment.</p>
+<h3>Payments</h3><p>Payments can be made by PhonePe / UPI QR shown on this page, or securely through Cashfree (UPI, cards and net banking). Monthly plans are billed in advance for the coming month. Prices are in INR unless marked USD and are inclusive of applicable taxes unless stated otherwise on the invoice.</p>
+<h3>Your responsibilities</h3><ul><li>Provide accurate business information and any material we need to deliver the work.</li><li>Never share passwords or OTPs with us. Where posting access is needed, use official manager access that you can revoke anytime.</li><li>You are responsible for approving samples and final content before it is published on your behalf.</li></ul>
+<h3>No outcome guarantee</h3><p>We guarantee delivery of the agreed work on the agreed schedule. We do not guarantee rankings, revenue, followers or AI recommendations, as these depend on third-party platforms.</p>
+<h3>Cancellation</h3><p>Monthly plans can be cancelled anytime by email or WhatsApp message; cancellation takes effect at the end of the current paid month. One-time services can be cancelled before work begins for a full refund (see Refund Policy).</p>
+<h3>Liability</h3><p>Our liability for any claim is limited to the amount you paid for the service in the month the claim arose. These terms are governed by the laws of India.</p>
+</div></div></details>
+<details class="reveal" id="privacy"><summary>Privacy Policy</summary><div class="acc-body"><div class="policy-body">
+<p>We collect only what we need to deliver your service and process payment: your name, business name, email, phone/WhatsApp number, and material you send us (such as reviews, page links or bank statements).</p>
+<ul><li><strong>Payments:</strong> Card and bank details for Cashfree payments are handled on Cashfree secure pages; UPI QR payments are handled by your UPI app. We never see or store your card number, UPI PIN, passwords or OTPs.</li>
+<li><strong>Your files:</strong> Bank statements and business material you share are used only to deliver your order and are deleted after delivery, unless you ask us to retain them for a monthly plan.</li>
+<li><strong>No selling data:</strong> We do not sell or rent your personal information to anyone.</li>
+<li><strong>Sharing:</strong> We share data only with service providers needed to run the business (payment processing, email) or where required by law.</li>
+<li><strong>Your rights:</strong> Email us anytime to access, correct or delete your information.</li></ul>
+<p>For privacy questions, contact us at the email listed in the Contact section above.</p>
+</div></div></details>
+<details class="reveal" id="refunds"><summary>Refund &amp; Cancellation Policy</summary><div class="acc-body"><div class="policy-body">
+<ul><li><strong>Free samples first:</strong> Every service starts with a free sample so you can judge quality before paying.</li>
+<li><strong>Monthly plans:</strong> Cancel anytime; you keep service until the end of the paid month. If we miss an agreed delivery deadline or the work does not match your approved sample, that month is free or refunded.</li>
+<li><strong>One-time services:</strong> Full refund if you cancel before work begins. If work has started but not been delivered, a partial refund based on work completed.</li>
+<li><strong>Delivered work:</strong> Once a deliverable (content pack, converted statement, audit report) has been delivered as agreed, it is not refundable, but we will fix errors free of charge.</li>
+<li><strong>How refunds are paid:</strong> Approved refunds go back to the original payment method within 5–7 business days.</li></ul>
+<p>To request a refund or cancellation, email or WhatsApp us using the Contact details above with your payment reference.</p>
+</div></div></details>
+<details class="reveal" id="delivery"><summary>Shipping &amp; Delivery Policy</summary><div class="acc-body"><div class="policy-body">
+<p>All our services are digital — nothing is physically shipped, and there are no shipping charges.</p>
+<ul><li><strong>Free samples:</strong> within 48 hours of receiving your details.</li>
+<li><strong>ReplyDesk:</strong> review replies delivered/posted within 48 hours of each review, with a monthly summary.</li>
+<li><strong>PagePack:</strong> full 30-day content pack delivered by email/file link within 3 business days of payment.</li>
+<li><strong>LedgerLine:</strong> converted sheet delivered within 24 hours per statement.</li>
+<li><strong>AEO Audit:</strong> first report within 5 business days; monthly proof reports thereafter.</li></ul>
+<p>Delivery is by email, WhatsApp or a download link, as agreed with you. If a delivery is delayed, we will inform you in advance; missed agreed deadlines are covered by our delivery guarantee and Refund Policy.</p>
+</div></div></details>
+</section>
+</div>
 </main>
-<footer class="wrap"><p><b>GrowthDesk</b> · Done for you · Flat pricing · India</p><p><a href="#services">Services</a><a href="#tap">Free sample</a><a href="#faq">FAQ</a><a href="#terms">Terms</a><a href="#privacy">Privacy</a><a href="#refund">Refunds</a></p></footer>
-<div class="dock"><a href="#services">✦ Services</a><a href="#sample">◎ Proof</a><a href="#tap">⚡ Pay</a><a class="cta" href="#tap">💬 Free sample →</a></div>
+<footer><div class="wrap">
+<nav aria-label="Footer">
+<a href="#services">Services</a><a href="#samples">Sample work</a><a href="#scan">Scan</a><a href="#about">About</a><a href="#contact">Contact</a>
+<a href="#terms">Terms of Service</a><a href="#privacy">Privacy Policy</a><a href="#refunds">Refund &amp; Cancellation</a><a href="#delivery">Shipping &amp; Delivery</a>
+</nav>
+<div class="foot-big">Growth<em>Desk</em><span class="dot">.</span></div>
+<div class="foot-meta"><span>Done-for-you services for small businesses · India</span>
+<span>Prices in INR unless marked USD · No contracts, cancel anytime</span><span>© 2026 GrowthDesk</span></div>
+</div></footer>
 <script>
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
-document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-document.getElementById('leadForm').addEventListener('submit',e=>{e.preventDefault();
-const b=document.getElementById('lfBusiness').value.trim(),s=document.getElementById('lfService').value,phoneEl=document.getElementById('lfPhone'),p=phoneEl.value.trim();
-const digits=p.replace(/\D/g,'').replace(/^91(?=\d{10}$)/,'');
-if(!/^[6-9]\d{9}$/.test(digits)){phoneEl.setCustomValidity('Enter a valid 10-digit Indian mobile number');phoneEl.reportValidity();return}phoneEl.setCustomValidity('');
-const msg=`Hi GrowthDesk, I want my free sample.\nBusiness: ${b}\nService: ${s}\nMy phone: ${p}\nPlease reply with my free sample. No calls needed.`;
-const w=window.open('https://wa.me/919405732640?text='+encodeURIComponent(msg),'_blank','noopener,noreferrer');if(w)w.opener=null;});
-const copyBtn=document.getElementById('copyUpi');
-copyBtn.addEventListener('click',async()=>{const id='9405732640@ybl';
-try{await navigator.clipboard.writeText(id)}catch(e){const t=document.createElement('textarea');t.value=id;document.body.appendChild(t);t.select();document.execCommand('copy');t.remove()}
-copyBtn.textContent='Copied ✓';setTimeout(()=>copyBtn.textContent='Copy UPI ID',2000);});
-// Desktop: UPI deep-links do nothing -> send user to QR pay section instead
-if(!/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)){document.querySelectorAll('a[href^="upi://"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();document.getElementById('tap').scrollIntoView({behavior:'smooth'});}));}
-</script></body></html>
+(function(){
+"use strict";
+var reduced=matchMedia("(prefers-reduced-motion: reduce)").matches;
+var hdr=document.getElementById("hdr"),prog=document.getElementById("progress"),ticking=false;
+function onScroll(){var y=scrollY,h=document.documentElement.scrollHeight-innerHeight;
+hdr.classList.toggle("scrolled",y>8);
+if(prog)prog.style.transform="scaleX("+(h>0?Math.min(y/h,1):0)+")";ticking=false}
+addEventListener("scroll",function(){if(!ticking){ticking=true;requestAnimationFrame(onScroll)}},{passive:true});onScroll();
+var words=["Review replies.","Content packs.","Clean ledgers.","AI visibility."],wi=0,rot=document.getElementById("rotator");
+if(rot&&!reduced)setInterval(function(){var cur=rot.querySelector(".word");if(cur)cur.classList.add("out");
+setTimeout(function(){wi=(wi+1)%words.length;rot.innerHTML='<span class="word in">'+words[wi]+"</span>"},300)},2800);
+function count(el){var t=+el.dataset.count,t0=null;
+function tick(ts){if(!t0)t0=ts;var p=Math.min((ts-t0)/1400,1),e=1-Math.pow(1-p,3);
+el.textContent=Math.round(t*e);if(p<1)requestAnimationFrame(tick)}
+if(reduced)el.textContent=t;else requestAnimationFrame(tick)}
+var io=new IntersectionObserver(function(es){es.forEach(function(en){
+if(en.isIntersecting){en.target.classList.add("in");
+en.target.querySelectorAll("[data-count]").forEach(count);io.unobserve(en.target)}})},
+{threshold:.1,rootMargin:"0px 0px -40px 0px"});
+document.querySelectorAll(".reveal").forEach(function(el,i){el.style.transitionDelay=(i%3)*80+"ms";io.observe(el)});
+document.querySelectorAll(".stats").forEach(function(el){io.observe(el)});
+var mq=document.getElementById("mq");if(mq)mq.innerHTML+=mq.innerHTML;
+if(matchMedia("(hover:hover) and (pointer:fine)").matches&&!reduced&&innerWidth>768){
+document.querySelectorAll(".magnetic").forEach(function(b){
+b.addEventListener("pointermove",function(e){var r=b.getBoundingClientRect();
+b.style.transform="translate("+((e.clientX-r.left-r.width/2)*.1)+"px,"+((e.clientY-r.top-r.height/2)*.2)+"px)"});
+b.addEventListener("pointerleave",function(){b.style.transform=""})})}
+document.querySelectorAll("details").forEach(function(d){
+var body=d.querySelector(".acc-body"),sum=d.querySelector("summary");if(!body||!sum)return;
+sum.addEventListener("click",function(e){e.preventDefault();
+if(d.open){body.style.maxHeight=body.scrollHeight+"px";
+requestAnimationFrame(function(){body.style.maxHeight="0px"});
+if(reduced){d.open=false;return}
+body.addEventListener("transitionend",function h(){d.open=false;body.removeEventListener("transitionend",h)},{once:true});
+}else{d.open=true;body.style.maxHeight="0px";
+requestAnimationFrame(function(){body.style.maxHeight=body.scrollHeight+"px"});
+body.addEventListener("transitionend",function h(){if(d.open)body.style.maxHeight="none";body.removeEventListener("transitionend",h)},{once:true})}})});
+function openHash(){var id=location.hash.replace("#","");if(!id)return;
+var el=document.getElementById(id);
+if(el&&el.tagName==="DETAILS"&&!el.open){el.open=true;
+var b=el.querySelector(".acc-body");if(b)b.style.maxHeight="none";
+el.scrollIntoView({behavior:reduced?"auto":"smooth"})}}
+addEventListener("hashchange",openHash);openHash();
+})();
+</script>
+</body>
+</html>
