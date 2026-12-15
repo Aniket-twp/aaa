@@ -1,26 +1,71 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Sanatan Yuva Samajik Sanstha — Concept Redesign by GrowthDesk</title>
-<style>*{box-sizing:border-box;margin:0;font-family:Georgia,serif}body{background:#fff8ec;color:#241407}
-.top{display:flex;justify-content:space-between;align-items:center;padding:18px 6vw;border-bottom:1px solid #ead9bd}
-.logo{font-weight:700}.logo span{color:#d95d00}
-.btn{background:#d95d00;color:#fff;padding:12px 20px;border-radius:999px;text-decoration:none;font-family:Arial;font-weight:700;display:inline-block}
-.hero{padding:64px 6vw 40px}h1{font-size:clamp(38px,6vw,68px);line-height:1.02}h1 em{color:#d95d00}
-p{font-family:Arial;line-height:1.7;color:#5b4632;margin:18px 0;font-size:17px;max-width:680px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;padding:10px 6vw 50px}
-.cause{background:#fff;border:1px solid #ead9bd;border-radius:20px;padding:24px}.cause h3{font-size:24px;margin:8px 0}
-.tag{font-family:Arial;font-size:12px;letter-spacing:.15em;color:#d95d00;font-weight:700}
-.trust{margin:0 6vw 56px;background:#241407;color:#fff8ec;border-radius:24px;padding:30px}.trust p{color:#e8dcc4}</style></head><body>
-<header class="top"><div class="logo">SYSS <span>•</span> Sanatan Yuva Samajik Sanstha</div><a class="btn" href="#donate">Donate</a></header>
-<section class="hero"><div class="tag">SEVA • SHIKSHA • SWASTHYA</div>
+<style>*{box-sizing:border-box;margin:0}body{font-family:Arial,sans-serif;background:#fff8ec;color:#241407}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 6vw;background:rgba(255,248,236,.96);position:sticky;top:0;border-bottom:1px solid #ead9bd;z-index:5}
+.logo{font-family:Georgia,serif;font-weight:700}.logo span{color:#d95d00}
+.btn{background:#d95d00;color:#fff;padding:12px 20px;border-radius:999px;text-decoration:none;font-weight:700;display:inline-block}
+.btn.dark{background:#241407}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center;padding:56px 6vw 44px}
+h1{font-family:Georgia,serif;font-size:clamp(38px,5.6vw,66px);line-height:1.03}h1 em{color:#d95d00}
+.tag{font-size:12px;letter-spacing:.16em;color:#d95d00;font-weight:700}
+p{line-height:1.7;color:#5b4632;margin:16px 0;font-size:16.5px}
+.hero img{width:100%;height:440px;object-fit:cover;border-radius:26px;box-shadow:0 24px 50px rgba(36,20,7,.22)}
+.stats{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.stat{background:#fff;border:1px solid #ead9bd;border-radius:16px;padding:14px 18px;min-width:140px}
+.stat b{font-family:Georgia,serif;font-size:22px;color:#d95d00;display:block}.stat span{font-size:12.5px;color:#7a6248}
+section{padding:10px 6vw 54px}h2{font-family:Georgia,serif;font-size:clamp(28px,4vw,42px);margin:8px 0 4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin-top:22px}
+.cause{background:#fff;border:1px solid #ead9bd;border-radius:22px;overflow:hidden}
+.cause img{width:100%;height:190px;object-fit:cover;display:block}
+.cause div{padding:20px}.cause h3{font-family:Georgia,serif;font-size:23px;margin:6px 0}.cause p{margin:6px 0;font-size:14.5px}
+.story{display:grid;grid-template-columns:.85fr 1.15fr;gap:32px;align-items:center;background:#ffe9c9;border-radius:26px;padding:30px}
+.story img{width:100%;height:340px;object-fit:cover;border-radius:20px}
+.story blockquote{font-family:Georgia,serif;font-size:clamp(20px,2.6vw,27px);line-height:1.45}
+.trust{background:#241407;color:#fff8ec;border-radius:26px;padding:32px;margin:0 6vw 56px}
+.trust p{color:#e8dcc4}.trust .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:18px}
+.trust .item{background:#33200d;border:1px solid #553a17;border-radius:16px;padding:16px;font-size:14px;line-height:1.6}
+.foot{padding:0 6vw 44px;font-size:12.5px;color:#8a725a;line-height:1.6}
+@media(max-width:820px){.hero,.story{grid-template-columns:1fr}.hero img{height:300px}}
+</style></head><body>
+<header class="top"><div class="logo">SYSS <span>•</span> Sanatan Yuva Samajik Sanstha</div><a class="btn" href="#donate">Donate 🙏</a></header>
+
+<section class="hero"><div>
+<div class="tag">SEVA • SHIKSHA • SWASTHYA</div>
 <h1>Young hands.<br><em>Real change</em> on the ground.</h1>
-<p>We work with rural and underserved communities on clean water, education, women's health and youth volunteering — with real photos, real beneficiaries and transparent reporting for every donor and CSR partner.</p>
-<a class="btn" href="#donate">Support a cause</a></section>
-<section class="grid">
-<div class="cause"><div class="tag">CLEAN WATER</div><h3>Safe water for rural families</h3><p>Sustainable clean-water systems that protect health and give families time back.</p></div>
-<div class="cause"><div class="tag">EDUCATION</div><h3>Learning that breaks poverty</h3><p>School support and digital literacy so children and youth can build better futures.</p></div>
-<div class="cause"><div class="tag">WOMEN'S HEALTH</div><h3>Shagun &amp; Sanjeevani</h3><p>Grassroots health support and awareness for women, told through real beneficiary stories.</p></div>
+<p>Sanatan Yuva Samajik Sanstha works with rural and underserved communities — clean water, education, women's health and youth volunteering. Real people, real villages, work you can see and verify.</p>
+<a class="btn" href="#donate">Support a cause</a> <a class="btn dark" href="#volunteer">Volunteer with us</a>
+<div class="stats">
+<div class="stat"><b>Women first</b><span>Shagun &amp; Sanjeevani health programs</span></div>
+<div class="stat"><b>Grassroots</b><span>Direct community-level implementation</span></div>
+<div class="stat"><b>Transparent</b><span>Registration, CSR &amp; reports in the open</span></div>
+</div></div>
+<img src="https://syssngo.com/web_assets/images/causes/img-1.jpg" alt="Sanstha community work">
 </section>
-<section class="trust" id="donate"><h2 style="font-size:30px">Transparency donors can verify</h2>
-<p>Registration &amp; CSR details • Annual reports • Donation receipts • UPI QR + bank details • Volunteer application form that lands directly on WhatsApp.</p>
-<p><b>Concept mockup by GrowthDesk — not the live site. Real photos, numbers and documents to be added with the Sanstha's approval.</b></p></section>
+
+<section><div class="tag">OUR CAUSES</div><h2>Where your support goes</h2>
+<div class="grid">
+<div class="cause"><img src="https://syssngo.com/web_assets/images/causes/grid-img-1.jpg" alt="Clean water"><div><div class="tag">CLEAN WATER</div><h3>Safe water for rural families</h3><p>A simple drop of clean water can transform lives — health, dignity and time back for families.</p></div></div>
+<div class="cause"><img src="https://syssngo.com/web_assets/images/causes/grid-img-3.jpg" alt="Education"><div><div class="tag">EDUCATION</div><h3>Learning that breaks poverty</h3><p>Education is the strongest tool to break the cycle of poverty and open doors for children.</p></div></div>
+<div class="cause"><img src="https://syssngo.com/web_assets/images/causes/grid-img-4.jpg" alt="Digital literacy"><div><div class="tag">DIGITAL LITERACY</div><h3>Skills for a better future</h3><p>Computer and internet skills that help youth find learning, work and new opportunities.</p></div></div>
+<div class="cause"><img src="https://syssngo.com/web_assets/images/causes/grid-img-2.jpg" alt="Women health"><div><div class="tag">WOMEN'S HEALTH</div><h3>Shagun &amp; Sanjeevani</h3><p>Health awareness, dignity and self-reliance for women and families at the grassroots.</p></div></div>
+</div></section>
+
+<section><div class="story">
+<img src="https://syssngo.com/uploads/1767021177_548702.jpg" alt="Beneficiary story">
+<div><div class="tag">REAL STORY • BIKANER</div>
+<blockquote>“Through this organisation, I received not only essential health support but also awareness and confidence.”</blockquote>
+<p><b>Neha Sharma, Bikaner</b> — Shagun Yojna beneficiary. Programs like Sanjeevani are creating real, positive change in the lives of women at the grassroots level.</p>
+</div></div></section>
+
+<div class="trust" id="donate"><div class="tag">DONATE • VOLUNTEER • PARTNER</div>
+<h2 style="color:#fff8ec">Transparency donors can verify</h2>
+<p>Donors and CSR partners check before they give. The full website will carry everything they need — in one place, in Hindi and English.</p>
+<div class="row">
+<div class="item"><b>🙏 UPI Donation</b><br>QR code + bank details, instant receipt note</div>
+<div class="item"><b>📄 Registration &amp; CSR</b><br>Trust and CSR details, annual reports</div>
+<div class="item" id="volunteer"><b>🤝 Volunteer / Intern</b><br>Simple form that lands on the Sanstha's WhatsApp</div>
+<div class="item"><b>📍 Contact</b><br>Office address, phone, email and map</div>
+</div></div>
+
+<p class="foot">Concept redesign by GrowthDesk using the Sanstha's own published photos — not the live website. Final site will use photos, numbers and documents approved by the Sanstha. <a href="index.html">See more GrowthDesk work</a></p>
 </body></html>
