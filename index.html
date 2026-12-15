@@ -391,6 +391,55 @@ footer{margin:0 6px;border-radius:36px 36px 0 0}
 }
 @media(max-width:480px){.svc-row{grid-template-columns:52px 1fr;gap:14px;padding:28px 20px}.svc-num{width:52px;height:52px}.svc-buy{grid-column:1/3}.svc-desc{grid-column:1/3}}
 @media(prefers-reduced-motion:reduce){.stamp svg{animation:none}}
+
+/* ===== v9 polished: same identity, smoother + mobile + conversion ===== */
+html{scroll-padding-top:96px;scroll-padding-bottom:110px}
+body{font-weight:450;letter-spacing:-.002em}
+h1{font-weight:720;letter-spacing:-.038em}
+h2{font-weight:720}.svc-row h3{font-weight:720}.logo{font-weight:720}
+.btn,.btn-pay,.qr-link{font-weight:650}
+section{padding-top:clamp(76px,9vw,118px)}
+.sec-head{margin-bottom:clamp(38px,5vw,58px)}
+.reveal{transform:translateY(24px);transition:opacity .75s var(--ease),transform .75s var(--ease)}
+.svc-row,.sample,.step,.trust-item,.qr-card,.contact-card{will-change:auto}
+img{content-visibility:auto}
+.lead-form{margin-top:22px;background:var(--ink);color:var(--paper);border-radius:var(--r-lg);padding:38px;box-shadow:var(--shadow-lg);display:grid;grid-template-columns:1fr 1.25fr;gap:36px;align-items:center}
+.lead-form h3{font-size:clamp(28px,3vw,40px);line-height:1.05;letter-spacing:-.03em;font-weight:720}
+.lead-form h3 .serif{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--accent)}
+.lead-form p{color:rgba(247,245,239,.72);margin-top:12px;font-size:15px}
+.lead-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.lead-fields label{font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:rgba(247,245,239,.62);display:block;margin-bottom:7px}
+.lead-fields input,.lead-fields select{width:100%;min-height:52px;border:1.5px solid rgba(247,245,239,.22);background:rgba(247,245,239,.08);color:var(--paper);border-radius:999px;padding:0 18px;font:inherit;font-size:15px;outline:none;transition:border-color .25s,background .25s}
+.lead-fields select option{color:var(--ink)}
+.lead-fields input::placeholder{color:rgba(247,245,239,.42)}
+.lead-fields input:focus,.lead-fields select:focus{border-color:var(--accent);background:rgba(247,245,239,.13)}
+.lead-fields .full{grid-column:1/-1}
+.lead-submit{grid-column:1/-1;min-height:56px;border:0;cursor:pointer;background:var(--accent);color:#fff;border-radius:999px;font:inherit;font-weight:700;font-size:15.5px;transition:transform .25s var(--ease),box-shadow .25s}
+.lead-submit:hover{transform:translateY(-2px);box-shadow:0 16px 36px rgba(255,77,0,.32)}
+.lead-note{grid-column:1/-1;font-size:13px!important;margin-top:0!important;text-align:center}
+.upi-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:18px}
+.upi-id{font-family:var(--mono);font-size:13px;background:rgba(17,17,16,.06);border:1.5px dashed rgba(17,17,16,.28);border-radius:999px;padding:10px 14px}
+.copy-upi{border:1.5px solid var(--ink);background:var(--ink);color:var(--paper);border-radius:999px;padding:11px 16px;font:inherit;font-weight:650;font-size:13.5px;cursor:pointer;transition:background .25s,transform .25s var(--ease)}
+.copy-upi:hover{background:var(--accent);border-color:var(--accent);transform:translateY(-1px)}
+.pay-amounts{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.pay-amounts a{text-decoration:none;color:var(--ink);background:rgba(255,77,0,.12);border-radius:999px;padding:9px 13px;font-size:13px;font-weight:650;transition:background .25s,color .25s,transform .25s var(--ease)}
+.pay-amounts a:hover{background:var(--accent);color:#fff;transform:translateY(-1px)}
+.dock{display:none}
+@media(max-width:768px){
+ body{padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+ section{padding-top:72px}
+ .lead-form{grid-template-columns:1fr;padding:30px 24px;border-radius:32px;gap:24px}
+ .lead-fields{grid-template-columns:1fr}
+ .lead-fields input,.lead-fields select{min-height:54px;font-size:16px}
+ .dock{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(10px + env(safe-area-inset-bottom));z-index:120;display:flex;gap:2px;align-items:center;background:rgba(255,255,255,.9);backdrop-filter:blur(18px) saturate(1.5);border:1.5px solid rgba(17,17,16,.12);border-radius:999px;padding:5px;box-shadow:0 18px 44px rgba(17,17,16,.18);max-width:calc(100vw - 16px)}
+ .dock a{text-decoration:none;color:var(--ink);font-size:13px;font-weight:650;padding:12px 13px;border-radius:999px;white-space:nowrap;min-height:44px;display:inline-flex;align-items:center}
+ .dock a.cta{background:var(--ink);color:var(--paper)}
+ .qr-link{min-height:44px;align-items:center}
+ .btn-pay{min-height:48px;align-items:center}
+ footer{margin-bottom:0}
+}
+@media(max-width:420px){.dock a{padding:11px 9px;font-size:12.5px}.hero-top .mono{font-size:10px;padding:9px 12px}}
+@media(prefers-reduced-motion:reduce){.lead-submit,.copy-upi,.pay-amounts a{transition:none}}
 </style>
 </head>
 <body>
@@ -400,7 +449,7 @@ footer{margin:0 6px;border-radius:36px 36px 0 0}
 <a class="logo" href="#" aria-label="GrowthDesk home"><svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#111110"/><polyline points="16,42 27,31 35,37 48,20" fill="none" stroke="#FF4D00" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><polyline points="38,20 48,20 48,30" fill="none" stroke="#FF4D00" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>GrowthDesk</a>
 <nav class="main" aria-label="Primary">
 <a href="#services">Services</a><a href="#samples">Sample work</a><a href="#how">How it works</a><a href="#faq">FAQ</a>
-<a class="nav-cta" href="https://wa.me/919405732640?text=Hi%20Aniket%2C%20I%20want%20my%20free%20GrowthDesk%20sample.%20My%20business%20is%3A%20" target="_blank" rel="noopener">Free sample →</a>
+<a class="nav-cta" href="https://wa.me/919405732640?text=Hi%20Aniket%2C%20I%20want%20my%20free%20GrowthDesk%20sample.%20My%20business%20is%3A%20" target="_blank" rel="noopener noreferrer">Free sample →</a>
 </nav></div></header>
 <main>
 <div class="hero"><div class="wrap"><div class="stamp" aria-hidden="true"><svg viewBox="0 0 132 132"><defs><path id="stamp-circle" d="M66,66 m-48,0 a48,48 0 1,1 96,0 a48,48 0 1,1 -96,0"/></defs><circle cx="66" cy="66" r="64" fill="#fff"/><text><textPath href="#stamp-circle">FREE SAMPLE • GROWTHDESK • FREE SAMPLE • </textPath></text></svg><span class="core">↓</span></div>
@@ -418,7 +467,7 @@ footer{margin:0 6px;border-radius:36px 36px 0 0}
 <div class="hero-side fade-up d2">
 <p>Every service starts with a free sample on your real business. If it is good, you pay a flat price. If not, you walk away with the sample.</p>
 <div class="cta-row">
-<a class="btn btn-ink magnetic" href="https://wa.me/919405732640?text=Hi%20Aniket%2C%20I%20want%20my%20free%20GrowthDesk%20sample.%20My%20business%20is%3A%20" target="_blank" rel="noopener">Get my free sample</a>
+<a class="btn btn-ink magnetic" href="https://wa.me/919405732640?text=Hi%20Aniket%2C%20I%20want%20my%20free%20GrowthDesk%20sample.%20My%20business%20is%3A%20" target="_blank" rel="noopener noreferrer">Get my free sample</a>
 <a class="btn btn-ghost magnetic" href="#services">See services ↓</a>
 </div></div></div>
 <div class="stats fade-up d3">
@@ -516,19 +565,34 @@ footer{margin:0 6px;border-radius:36px 36px 0 0}
 <div><span class="mono">Scan to chat</span>
 <h3>Free sample,<br><span class="serif">on WhatsApp.</span></h3>
 <p>Scan with your phone camera. It opens WhatsApp to +91 94057 32640 with your free-sample message already typed.</p>
-<a class="qr-link" href="https://wa.me/919405732640?text=Hi%20Aniket%2C%20I%20want%20my%20free%20GrowthDesk%20sample.%20My%20business%20is%3A%20" target="_blank" rel="noopener">Or tap here on this phone →</a></div>
+<a class="qr-link" href="https://wa.me/919405732640?text=Hi%20Aniket%2C%20I%20want%20my%20free%20GrowthDesk%20sample.%20My%20business%20is%3A%20" target="_blank" rel="noopener noreferrer">Or tap here on this phone →</a></div>
 <div class="qr-frame"><svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" role="img" aria-label="WhatsApp QR code" class="segno"><path transform="scale(8)" class="qrline" stroke="#111110" d="M2 2.5h7m2 0h1m3 0h2m3 0h1m2 0h3m2 0h1m2 0h2m1 0h1m1 0h7m-41 1h1m5 0h1m1 0h1m5 0h4m6 0h3m3 0h1m1 0h1m1 0h1m5 0h1m-41 1h1m1 0h3m1 0h1m1 0h1m1 0h2m3 0h4m1 0h3m1 0h2m4 0h1m3 0h1m1 0h3m1 0h1m-41 1h1m1 0h3m1 0h1m1 0h1m2 0h1m3 0h2m3 0h1m1 0h1m1 0h1m3 0h2m1 0h1m2 0h1m1 0h3m1 0h1m-41 1h1m1 0h3m1 0h1m2 0h1m1 0h2m5 0h2m1 0h2m2 0h1m2 0h1m1 0h2m2 0h1m1 0h3m1 0h1m-41 1h1m5 0h1m2 0h2m4 0h3m2 0h1m3 0h3m1 0h2m2 0h1m1 0h1m5 0h1m-41 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-33 1h1m1 0h1m1 0h3m1 0h1m1 0h1m4 0h2m1 0h1m5 0h1m-33 1h1m5 0h1m1 0h1m1 0h6m1 0h4m4 0h1m3 0h1m2 0h3m2 0h3m-40 1h6m1 0h2m2 0h2m3 0h1m2 0h2m2 0h3m1 0h2m1 0h2m1 0h1m2 0h1m-35 1h1m3 0h3m1 0h5m1 0h1m7 0h2m1 0h4m1 0h2m1 0h2m-37 1h5m4 0h1m6 0h1m2 0h1m2 0h1m3 0h1m1 0h1m1 0h3m2 0h3m1 0h2m-41 1h2m2 0h10m1 0h1m2 0h2m2 0h3m2 0h2m1 0h1m3 0h1m4 0h2m-40 1h1m1 0h2m5 0h1m3 0h4m13 0h4m1 0h2m2 0h1m-41 1h2m2 0h1m1 0h1m1 0h4m1 0h2m1 0h1m1 0h1m1 0h1m1 0h3m1 0h2m4 0h2m2 0h1m-37 1h1m1 0h1m2 0h1m1 0h3m2 0h1m1 0h3m1 0h1m1 0h1m2 0h1m4 0h1m4 0h1m1 0h5m-40 1h1m1 0h1m2 0h3m1 0h1m2 0h1m2 0h2m3 0h1m1 0h2m1 0h9m1 0h1m2 0h1m-38 1h2m1 0h2m7 0h3m2 0h7m2 0h3m1 0h6m2 0h2m-41 1h1m2 0h2m1 0h1m1 0h1m1 0h6m1 0h3m3 0h7m1 0h1m3 0h2m1 0h1m1 0h1m-40 1h1m1 0h1m1 0h1m3 0h4m3 0h1m2 0h3m1 0h2m1 0h3m1 0h1m1 0h2m2 0h2m1 0h2m-41 1h4m1 0h2m2 0h1m1 0h1m1 0h1m2 0h1m1 0h1m2 0h2m4 0h1m1 0h1m1 0h1m3 0h1m2 0h1m1 0h1m-41 1h1m1 0h1m1 0h2m1 0h1m2 0h2m2 0h1m1 0h1m5 0h4m1 0h1m2 0h3m1 0h1m1 0h1m-36 1h2m3 0h2m1 0h1m1 0h4m6 0h2m4 0h1m2 0h1m1 0h2m3 0h2m-39 1h3m1 0h2m1 0h1m1 0h2m2 0h3m2 0h1m3 0h1m3 0h3m5 0h1m1 0h1m-37 1h1m3 0h6m1 0h1m1 0h1m1 0h2m1 0h2m2 0h2m2 0h1m1 0h1m1 0h1m1 0h4m1 0h1m-38 1h2m1 0h1m3 0h1m2 0h2m3 0h2m2 0h1m2 0h3m1 0h3m1 0h2m1 0h2m1 0h2m1 0h2m-40 1h2m3 0h2m1 0h2m2 0h3m1 0h2m1 0h3m3 0h3m1 0h1m1 0h2m2 0h1m-35 1h1m5 0h3m1 0h1m5 0h3m3 0h1m5 0h2m1 0h1m1 0h6m-41 1h1m1 0h1m1 0h3m4 0h2m2 0h4m4 0h1m1 0h2m4 0h1m3 0h1m1 0h2m-39 1h1m2 0h1m1 0h1m3 0h2m2 0h1m2 0h1m3 0h1m1 0h1m1 0h1m1 0h1m3 0h3m1 0h4m1 0h2m-41 1h2m1 0h1m1 0h2m3 0h1m5 0h2m2 0h1m1 0h2m1 0h1m1 0h2m1 0h2m1 0h1m1 0h2m1 0h1m1 0h1m-41 1h1m2 0h1m1 0h1m3 0h1m2 0h1m1 0h1m1 0h1m1 0h3m3 0h1m1 0h3m1 0h1m3 0h1m2 0h1m-38 1h1m1 0h1m2 0h3m1 0h7m1 0h1m1 0h2m1 0h1m2 0h1m3 0h2m1 0h8m-32 1h2m1 0h3m2 0h4m2 0h6m4 0h1m3 0h2m1 0h1m-40 1h7m2 0h4m1 0h1m2 0h1m2 0h2m3 0h3m3 0h2m1 0h1m1 0h1m1 0h2m-40 1h1m5 0h1m3 0h3m2 0h6m1 0h1m2 0h1m5 0h2m3 0h2m-38 1h1m1 0h3m1 0h1m7 0h2m1 0h1m3 0h5m1 0h2m1 0h7m2 0h2m-41 1h1m1 0h3m1 0h1m3 0h2m1 0h1m2 0h4m2 0h3m2 0h4m4 0h1m1 0h1m1 0h1m-40 1h1m1 0h3m1 0h1m3 0h1m1 0h1m1 0h2m6 0h1m1 0h1m2 0h3m3 0h5m-38 1h1m5 0h1m4 0h1m4 0h1m1 0h3m7 0h1m1 0h1m5 0h1m1 0h1m1 0h1m-41 1h7m1 0h3m2 0h1m1 0h1m1 0h1m2 0h1m4 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h4"/></svg></div>
 </article>
 <article class="qr-card reveal">
 <div><span class="mono">Scan to pay</span>
 <h3>PhonePe / UPI,<br><span class="serif">scan &amp; pay.</span></h3>
 <p>Scan with PhonePe or any UPI app. Payee name: <b>ANIKET DILIP BORUDE</b>. After paying, send the screenshot on WhatsApp and your work starts.</p>
-<a class="qr-link" href="https://wa.me/919405732640?text=Hi%20Aniket%2C%20I%20just%20paid%20for%20GrowthDesk.%20Sharing%20my%20payment%20screenshot." target="_blank" rel="noopener">Confirm payment on WhatsApp →</a></div>
+<div class="upi-row"><span class="upi-id" id="upiId">9405732640@ybl</span><button class="copy-upi" id="copyUpi" type="button">Copy UPI ID</button></div>
+<div class="pay-amounts" aria-label="Tap to pay amounts"><a class="paybtn" href="upi://pay?pa=9405732640@ybl&amp;pn=ANIKET%20DILIP%20BORUDE&amp;cu=INR&amp;am=999&amp;tn=GrowthDesk%20ReplyDesk">ReplyDesk ₹999</a><a class="paybtn" href="upi://pay?pa=9405732640@ybl&amp;pn=ANIKET%20DILIP%20BORUDE&amp;cu=INR&amp;am=499&amp;tn=GrowthDesk%20LedgerLine">LedgerLine ₹499</a><a class="paybtn" href="upi://pay?pa=9405732640@ybl&amp;pn=ANIKET%20DILIP%20BORUDE&amp;cu=INR&amp;am=999&amp;tn=GrowthDesk%20PagePack">PagePack ₹999</a><a class="paybtn" href="upi://pay?pa=9405732640@ybl&amp;pn=ANIKET%20DILIP%20BORUDE&amp;cu=INR&amp;am=2499&amp;tn=GrowthDesk%20PagePack%20Pro">PagePack ₹2,499</a></div>
+<a class="qr-link" href="https://wa.me/919405732640?text=Hi%20Aniket%2C%20I%20just%20paid%20for%20GrowthDesk.%20Sharing%20my%20payment%20screenshot." target="_blank" rel="noopener noreferrer">Confirm payment on WhatsApp →</a></div>
 <div class="qr-frame">
-<img src="data:image/png;base64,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" alt="PhonePe UPI payment QR code for ANIKET DILIP BORUDE" width="658" height="658">
+<img loading="lazy" decoding="async" src="data:image/png;base64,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" alt="PhonePe UPI payment QR code for ANIKET DILIP BORUDE" width="658" height="658">
 </div>
 </article>
-</div></section>
+</div>
+<form class="lead-form reveal" id="leadForm" novalidate>
+<div><span class="mono" style="color:var(--accent)">Free sample form</span>
+<h3>Tell us once.<br><span class="serif">We do the rest.</span></h3>
+<p>Fill this in and WhatsApp opens with your details ready. Just hit send — we reply with your free sample, no calls needed.</p></div>
+<div class="lead-fields">
+<div class="full"><label for="lfBiz">Business name</label><input id="lfBiz" name="business" required autocomplete="organization" placeholder="e.g. Smile Dental Clinic"></div>
+<div><label for="lfSvc">Free sample</label><select id="lfSvc" name="service" required>
+<option value="">Choose one</option><option>ReplyDesk — 10 free replies</option><option>PagePack — free 7-day pack</option><option>LedgerLine — free conversion</option><option>AEO Audit — free 1-page audit</option><option>Not sure yet</option></select></div>
+<div><label for="lfPhone">Phone / WhatsApp</label><input id="lfPhone" name="phone" type="tel" inputmode="tel" required pattern="(\+91[\s-]?)?[6-9][0-9]{4}[\s-]?[0-9]{5}" maxlength="15" title="Enter a valid 10-digit Indian mobile number" placeholder="98765 43210" autocomplete="tel"></div>
+<button class="lead-submit" type="submit">Send on WhatsApp →</button>
+<p class="lead-note">Instant auto-reply on WhatsApp · Sample within 48 hours</p>
+</div></form>
+</section>
 
 <section id="faq">
 <div class="sec-head reveal"><div><span class="mono">06 — FAQ</span><h2>Questions,<br><span class="serif">straight answers.</span></h2></div></div>
@@ -551,7 +615,7 @@ footer{margin:0 6px;border-radius:36px 36px 0 0}
 <dl>
 <dt>Business</dt><dd>GrowthDesk</dd>
 <dt>Email</dt><dd><a href="mailto:aniketborude80@gmail.com">aniketborude80@gmail.com</a></dd>
-<dt>Phone / WhatsApp</dt><dd><a href="https://wa.me/919405732640?text=Hi%20Aniket%2C%20I%20want%20my%20free%20GrowthDesk%20sample.%20My%20business%20is%3A%20" target="_blank" rel="noopener">+91 94057 32640</a></dd>
+<dt>Phone / WhatsApp</dt><dd><a href="https://wa.me/919405732640?text=Hi%20Aniket%2C%20I%20want%20my%20free%20GrowthDesk%20sample.%20My%20business%20is%3A%20" target="_blank" rel="noopener noreferrer">+91 94057 32640</a></dd>
 <dt>Location</dt><dd>India</dd>
 <dt>Support hours</dt><dd>Monday–Saturday, 10 AM–7 PM IST</dd>
 </dl></div>
@@ -607,6 +671,7 @@ footer{margin:0 6px;border-radius:36px 36px 0 0}
 <div class="foot-meta"><span>Done-for-you services for small businesses · India</span>
 <span>Prices in INR unless marked USD · No contracts, cancel anytime</span><span>© 2026 GrowthDesk</span></div>
 </div></footer>
+<nav class="dock" aria-label="Quick actions"><a href="#services">Services</a><a href="#samples">Proof</a><a href="#scan">Pay</a><a class="cta" href="#leadForm">Free sample →</a></nav>
 <script>
 (function(){
 "use strict";
@@ -651,6 +716,26 @@ if(el&&el.tagName==="DETAILS"&&!el.open){el.open=true;
 var b=el.querySelector(".acc-body");if(b)b.style.maxHeight="none";
 el.scrollIntoView({behavior:reduced?"auto":"smooth"})}}
 addEventListener("hashchange",openHash);openHash();
+
+var copyBtn=document.getElementById("copyUpi");
+if(copyBtn)copyBtn.addEventListener("click",function(){var id="9405732640@ybl";
+function done(){copyBtn.textContent="Copied ✓";setTimeout(function(){copyBtn.textContent="Copy UPI ID"},1800)}
+if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(id).then(done).catch(done);
+else{var t=document.createElement("textarea");t.value=id;document.body.appendChild(t);t.select();try{document.execCommand("copy")}catch(e){}t.remove();done()}});
+if(matchMedia("(hover:hover) and (pointer:fine)").matches){
+document.querySelectorAll(".paybtn").forEach(function(a){a.addEventListener("click",function(e){
+e.preventDefault();document.getElementById("scan").scrollIntoView({behavior:reduced?"auto":"smooth"})})})}
+var lf=document.getElementById("leadForm");
+if(lf)lf.addEventListener("submit",function(e){e.preventDefault();
+var biz=document.getElementById("lfBiz"),svc=document.getElementById("lfSvc"),ph=document.getElementById("lfPhone");
+var digits=ph.value.replace(/\D/g,"");if(digits.length===12&&digits.indexOf("91")===0)digits=digits.slice(2);
+if(!biz.value.trim()){biz.focus();biz.reportValidity();return}
+if(!svc.value){svc.focus();svc.reportValidity();return}
+if(!/^[6-9][0-9]{9}$/.test(digits)){ph.setCustomValidity("Enter a valid 10-digit Indian mobile number");ph.reportValidity();ph.focus();return}
+ph.setCustomValidity("");
+var msg="Hi GrowthDesk, I want my free sample.\nBusiness: "+biz.value.trim()+"\nService: "+svc.value+"\nMy phone: "+digits+"\nPlease reply with my free sample. No calls needed.";
+window.open("https://wa.me/919405732640?text="+encodeURIComponent(msg),"_blank","noopener,noreferrer")});
+
 })();
 </script>
 </body>
