@@ -1,0 +1,61 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AEO Audit — Does AI Recommend Your Business?</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,Arial;background:#0b1020;color:#eef2ff}
+.wrap{max-width:980px;margin:auto;padding:48px 20px}h1{font-size:44px;line-height:1.05;margin:8px 0}h1 span{color:#7dd3fc}
+.sub{color:#aab4d6;font-size:18px;max-width:680px}.card{background:#141b34;border:1px solid #26325e;border-radius:18px;padding:24px;margin-top:28px}
+label{display:block;font-size:13px;color:#aab4d6;margin:14px 0 6px}input,select{width:100%;padding:13px;border-radius:10px;border:1px solid #33427a;background:#0d1430;color:#fff;font-size:16px}
+button{margin-top:20px;background:#38bdf8;color:#04111f;border:0;padding:14px 22px;border-radius:12px;font-weight:800;font-size:16px;cursor:pointer;width:100%}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:18px}.stat{background:#0d1430;border:1px solid #26325e;border-radius:14px;padding:18px}.big{font-size:36px;font-weight:900}.muted{color:#aab4d6}
+table{width:100%;border-collapse:collapse;margin-top:14px}td,th{padding:10px;border-bottom:1px solid #26325e;text-align:left}.yes{color:#4ade80;font-weight:700}.no{color:#f87171;font-weight:700}.mid{color:#facc15;font-weight:700}
+.badge{display:inline-block;background:#12314a;color:#7dd3fc;padding:5px 10px;border-radius:999px;font-size:12px;font-weight:700}
+#report{display:none}.fix li{margin:8px 0}.price{display:flex;gap:14px;flex-wrap:wrap}.price .stat{flex:1;min-width:200px}
+</style></head><body><div class="wrap">
+<span class="badge">MVP SHOWCASE</span>
+<h1>Does ChatGPT recommend <span>your business?</span></h1>
+<p class="sub">Customers now ask AI who to buy from. We check if ChatGPT, Perplexity and Gemini name you — or your competitors — then give you the fix list.</p>
+<div class="card">
+<label>Business name</label><input id="biz" value="BrightSmile Dental">
+<label>City / market</label><input id="city" value="Austin, Texas">
+<label>Category</label><select id="cat"><option>Dental clinic</option><option>Marketing agency</option><option>Coaching institute</option><option>Restaurant</option><option>Real estate</option></select>
+<label>Top competitor</label><input id="comp" value="Austin Dental Care">
+<button onclick="run()">Run free AI visibility audit</button>
+<p class="muted" style="font-size:13px">Demo mode: sample scoring engine. Live version queries AI engines daily via API.</p>
+</div>
+<div class="card" id="report">
+<h2 id="rtitle"></h2>
+<div class="grid">
+<div class="stat"><div class="muted">AI Visibility Score</div><div class="big" id="score"></div><div class="muted" id="verdict"></div></div>
+<div class="stat"><div class="muted">Prompts where you appear</div><div class="big" id="appear"></div><div class="muted">out of 25 buyer prompts</div></div>
+<div class="stat"><div class="muted">Competitor appears</div><div class="big" id="compScore"></div><div class="muted">out of 25 buyer prompts</div></div>
+</div>
+<table><tr><th>AI engine</th><th>You</th><th>Competitor</th><th>Sentiment</th></tr><tbody id="rows"></tbody></table>
+<h3>Your top 5 fixes</h3><ul class="fix">
+<li>Publish answer-first pages for your top 10 buyer questions.</li>
+<li>Get named on review sites, directories and local listicles AI cites.</li>
+<li>Reply to every Google review with service + city keywords.</li>
+<li>Add FAQ schema so AI can quote your prices and services.</li>
+<li>Post one original data point monthly (prices, results, case study).</li></ul>
+<div class="price">
+<div class="stat"><b>Starter</b><div class="big">$99<span class="muted" style="font-size:16px">/mo</span></div><div class="muted">25 prompts, monthly report</div></div>
+<div class="stat"><b>Growth</b><div class="big">$249<span class="muted" style="font-size:16px">/mo</span></div><div class="muted">100 prompts, fixes done for you</div></div>
+<div class="stat"><b>Agency</b><div class="big">$499<span class="muted" style="font-size:16px">/mo</span></div><div class="muted">White-label, 10 clients</div></div>
+</div></div></div>
+<script>
+function hash(s){let h=0;for(const c of s)h=(h*31+c.charCodeAt(0))%997;return h}
+function run(){
+ const biz=document.getElementById('biz').value||'Your Business',city=document.getElementById('city').value,comp=document.getElementById('comp').value||'Competitor';
+ const h=hash(biz+city),score=28+(h%38),appear=Math.round(score/4),compAppear=14+(h%9);
+ document.getElementById('report').style.display='block';
+ document.getElementById('rtitle').textContent=biz+' — AI Visibility Report ('+city+')';
+ document.getElementById('score').textContent=score+'/100';
+ document.getElementById('verdict').textContent=score<45?'AI is sending your customers to competitors.':'Visible, but competitors still win key prompts.';
+ document.getElementById('appear').textContent=appear;document.getElementById('compScore').textContent=compAppear;
+ const engines=['ChatGPT','Perplexity','Gemini','Google AI Overviews','Claude'];
+ document.getElementById('rows').innerHTML=engines.map((e,i)=>{
+   const you=(h+i*7)%10,cp=5+((h+i*3)%5);
+   const cls=you>=6?'yes':you>=3?'mid':'no',label=you>=6?'Named':you>=3?'Sometimes':'Missing';
+   return `<tr><td>${e}</td><td class="${cls}">${label}</td><td>${cp}/10 prompts</td><td>${you>=5?'Positive':'Neutral'}</td></tr>`}).join('');
+ document.getElementById('report').scrollIntoView({behavior:'smooth'});
+}
+</script></body></html>
