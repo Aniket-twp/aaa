@@ -1,0 +1,856 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sanatan Yuva Samajik Sanstha — Clean Water, Education, Women's Health in Rajasthan</title>
+<meta name="description" content="Sanatan Yuva Samajik Sanstha brings clean water, education and women's health support to families across Rajasthan. Give once or monthly by UPI.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,300;1,9..144,400;1,9..144,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F5F0E4;
+  --bone:#EFE8D8;
+  --bone-2:#E7DCC4;
+  --ink:#17150F;
+  --ink-2:#423C2E;
+  --muted:#7C7460;
+  --line:#D9CFB6;
+  --line-dark:rgba(237,230,214,.18);
+  --amber:#B07C24;
+  --amber-bright:#DDA94E;
+  --deep:#0F130D;
+  --deep-2:#161C13;
+  --cream:#EDE6D4;
+  --cream-70:rgba(237,230,212,.72);
+  --radius:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Manrope",system-ui,-apple-system,sans-serif;
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+  overflow-x:hidden;
+}
+::selection{background:var(--amber);color:#fff}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+button{font-family:inherit;cursor:pointer}
+.wrap{max-width:1220px;margin:0 auto;padding:0 24px}
+.eyebrow{
+  font-size:11px;font-weight:800;letter-spacing:.26em;text-transform:uppercase;color:var(--amber);
+  display:flex;align-items:center;gap:14px;
+}
+.eyebrow::before{content:"";width:34px;height:1px;background:currentColor;flex:none}
+.eyebrow.no-rule::before{display:none}
+.serif{font-family:"Fraunces",Georgia,serif}
+
+/* ---------- header ---------- */
+header{
+  position:fixed;inset:0 0 auto;z-index:80;
+  transition:background .35s ease,box-shadow .35s ease,color .35s ease;
+  color:var(--cream);
+}
+header.scrolled{background:rgba(245,240,228,.94);color:var(--ink);box-shadow:0 1px 0 var(--line);backdrop-filter:blur(10px)}
+.hrow{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:18px 0}
+.logo{font-family:"Fraunces",serif;font-size:22px;font-weight:600;line-height:1.05;letter-spacing:.01em}
+.logo small{display:block;font-family:"Manrope",sans-serif;font-size:9px;font-weight:800;letter-spacing:.32em;text-transform:uppercase;opacity:.72;margin-top:3px}
+nav.main{display:flex;gap:34px;font-size:12px;font-weight:700;letter-spacing:.15em;text-transform:uppercase}
+nav.main a{opacity:.82;position:relative;padding:4px 0}
+nav.main a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:1px;background:currentColor;transition:width .3s ease}
+nav.main a:hover{opacity:1}
+nav.main a:hover::after{width:100%}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  padding:15px 30px;border-radius:999px;border:1px solid transparent;
+  font-weight:800;font-size:14px;letter-spacing:.02em;line-height:1;
+  transition:transform .25s ease,background .25s ease,color .25s ease,border-color .25s ease;
+  white-space:nowrap;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(0)}
+.btn-cream{background:var(--cream);color:var(--ink)}
+.btn-cream:hover{background:#fff}
+.btn-ink{background:var(--ink);color:var(--cream)}
+.btn-ink:hover{background:#000}
+.btn-ghost{border-color:rgba(237,230,212,.55);color:var(--cream);background:transparent}
+.btn-ghost:hover{border-color:var(--cream)}
+.btn-header{padding:12px 24px;background:var(--amber);color:#fff}
+.btn-header:hover{background:#96681B}
+header.scrolled .btn-header{background:var(--ink);color:var(--cream)}
+@media(max-width:880px){nav.main{display:none}}
+
+/* ---------- hero ---------- */
+.hero{position:relative;background:var(--deep);color:var(--cream);overflow:hidden}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{
+  width:100%;height:118%;object-fit:cover;object-position:center 38%;
+  filter:grayscale(38%) contrast(1.06) brightness(.58);
+  will-change:transform;
+}
+.hero-media::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(90deg,rgba(9,12,7,.88) 0%,rgba(9,12,7,.62) 46%,rgba(9,12,7,.28) 78%,rgba(9,12,7,.45) 100%),
+             linear-gradient(0deg,rgba(9,12,7,.92) 0%,rgba(9,12,7,0) 42%);
+}
+.hero-inner{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:minmax(0,1.25fr) minmax(340px,.75fr);
+  gap:64px;align-items:end;
+  padding:168px 0 72px;
+  min-height:100svh;
+}
+.hero .eyebrow{color:var(--amber-bright)}
+h1{
+  font-family:"Fraunces",serif;font-weight:400;
+  font-size:clamp(46px,6.6vw,92px);
+  line-height:1.0;letter-spacing:-.018em;
+  margin:22px 0 24px;max-width:12ch;
+}
+h1 em{font-style:italic;font-weight:300;color:var(--amber-bright)}
+.mission{font-size:clamp(16px,1.6vw,19px);line-height:1.65;color:rgba(237,230,212,.92);max-width:54ch}
+.mission strong{color:#fff;font-weight:800}
+.hindi{margin-top:18px;font-size:15px;letter-spacing:.05em;color:var(--cream-70)}
+.hero-meta{
+  display:flex;flex-wrap:wrap;gap:0;margin-top:44px;
+  border-top:1px solid var(--line-dark);
+}
+.hero-meta div{padding:18px 34px 2px 0;margin-right:34px}
+.hero-meta b{font-family:"Fraunces",serif;font-weight:500;font-size:21px;display:block;line-height:1.2}
+.hero-meta span{font-size:10.5px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--cream-70)}
+.caption{
+  font-size:12.5px;line-height:1.55;color:var(--muted);
+  border-left:1px solid var(--line);padding-left:14px;margin-top:16px;max-width:52ch;
+}
+.caption b{color:var(--ink-2);font-weight:800}
+.hero .caption{color:var(--cream-70);border-left-color:rgba(237,230,212,.35)}
+.hero .caption b{color:var(--cream)}
+
+/* donation card */
+.donate-card{
+  background:var(--paper);color:var(--ink);
+  border-radius:22px;padding:30px 30px 26px;
+  box-shadow:0 40px 80px -30px rgba(0,0,0,.65);
+  align-self:end;
+}
+.donate-card h2{
+  font-family:"Fraunces",serif;font-weight:500;font-size:27px;line-height:1.15;letter-spacing:-.01em;
+}
+.donate-card .sub{font-size:14px;color:var(--ink-2);margin-top:8px;line-height:1.55}
+.toggle{
+  display:grid;grid-template-columns:1fr 1fr;gap:4px;
+  background:var(--bone);border:1px solid var(--line);
+  border-radius:999px;padding:4px;margin:22px 0 16px;
+}
+.toggle button{
+  border:0;background:transparent;border-radius:999px;padding:11px 8px;
+  font-size:13.5px;font-weight:800;letter-spacing:.03em;color:var(--ink-2);
+  transition:background .25s ease,color .25s ease;
+}
+.toggle button[aria-pressed="true"]{background:var(--ink);color:var(--cream)}
+.amounts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.amt{
+  border:1px solid var(--line);background:#fff;border-radius:14px;
+  padding:16px 6px 13px;text-align:center;color:var(--ink);
+  transition:border-color .2s ease,background .2s ease,color .2s ease,transform .2s ease;
+}
+.amt b{font-family:"Fraunces",serif;font-weight:600;font-size:24px;display:block;line-height:1}
+.amt span{font-size:10px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);display:block;margin-top:6px}
+.amt:hover{border-color:var(--amber);transform:translateY(-1px)}
+.amt.sel{background:var(--ink);border-color:var(--ink);color:var(--cream)}
+.amt.sel span{color:var(--amber-bright)}
+.custom-row{
+  display:flex;align-items:center;gap:10px;margin-top:10px;
+  border:1px solid var(--line);background:#fff;border-radius:14px;padding:0 16px;
+  transition:border-color .2s ease;
+}
+.custom-row:focus-within{border-color:var(--amber)}
+.custom-row.sel{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.custom-row label{font-family:"Fraunces",serif;font-size:20px;font-weight:600;color:var(--muted)}
+.custom-row input{
+  flex:1;min-width:0;border:0;outline:0;background:transparent;
+  font-family:"Manrope",sans-serif;font-size:16px;font-weight:700;color:var(--ink);
+  padding:15px 0;
+}
+.custom-row input::placeholder{color:#B4AB94;font-weight:600}
+.custom-row .per{font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.outcome{
+  margin-top:18px;padding:15px 17px;border-radius:14px;
+  background:var(--bone);border:1px solid var(--line);
+  font-size:14.5px;line-height:1.55;color:var(--ink-2);
+}
+.outcome b{color:var(--ink)}
+.give-btn{
+  width:100%;margin-top:16px;padding:18px 20px;border:0;border-radius:999px;
+  background:var(--amber);color:#fff;
+  font-size:16px;font-weight:800;letter-spacing:.02em;
+  transition:background .25s ease,transform .25s ease;
+}
+.give-btn:hover{background:#96681B;transform:translateY(-2px)}
+.give-note{margin-top:14px;font-size:12.5px;line-height:1.6;color:var(--muted);text-align:center}
+.give-note b{color:var(--ink-2)}
+@media(max-width:1020px){
+  .hero-inner{grid-template-columns:1fr;gap:44px;padding-top:140px;min-height:0}
+  .donate-card{max-width:560px}
+  h1{max-width:14ch}
+}
+@media(max-width:560px){
+  .wrap{padding:0 18px}
+  .donate-card{padding:24px 20px 20px;border-radius:18px}
+  .hero-inner{padding:122px 0 56px}
+  .hero-meta div{padding-right:20px;margin-right:20px}
+  .btn-header{padding:11px 18px}
+  .logo{font-size:19px}
+}
+
+/* ---------- marquee ---------- */
+.marquee{background:var(--ink);color:var(--bone);overflow:hidden;padding:15px 0;border-top:1px solid rgba(255,255,255,.06)}
+.mtrack{display:flex;gap:52px;width:max-content;white-space:nowrap;animation:scroll 34s linear infinite}
+.mtrack span{font-family:"Fraunces",serif;font-style:italic;font-weight:400;font-size:17px}
+.mtrack i{font-style:normal;color:var(--amber-bright)}
+@keyframes scroll{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.mtrack{animation:none}}
+
+/* ---------- sections ---------- */
+section{padding:112px 0}
+.shead{display:flex;justify-content:space-between;align-items:flex-end;gap:36px;flex-wrap:wrap;margin-bottom:60px}
+h2.title{
+  font-family:"Fraunces",serif;font-weight:400;
+  font-size:clamp(36px,4.8vw,60px);line-height:1.06;letter-spacing:-.014em;
+  max-width:17ch;margin-top:18px;
+}
+h2.title em{font-style:italic;font-weight:300;color:var(--amber)}
+.shead p{max-width:400px;font-size:16px;color:var(--ink-2)}
+.rule{height:1px;background:var(--line);border:0}
+
+/* promises */
+.promises{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--ink)}
+.promise{padding:32px 26px 8px 0;border-right:1px solid var(--line)}
+.promise:last-child{border-right:0}
+.promise .no{font-family:"Fraunces",serif;font-style:italic;font-size:15px;color:var(--amber)}
+.promise h3{font-family:"Fraunces",serif;font-weight:500;font-size:24px;line-height:1.2;margin:16px 0 12px}
+.promise p{font-size:14.5px;color:var(--ink-2)}
+@media(max-width:960px){
+  .promises{grid-template-columns:1fr 1fr}
+  .promise{border-bottom:1px solid var(--line);padding-bottom:28px}
+  .promise:nth-child(2){border-right:0}
+}
+@media(max-width:540px){
+  .promises{grid-template-columns:1fr}
+  .promise{border-right:0}
+}
+
+/* programmes — photo essay */
+.programmes{background:var(--deep);color:var(--cream)}
+.programmes .eyebrow{color:var(--amber-bright)}
+.programmes h2.title em{color:var(--amber-bright)}
+.programmes .shead p{color:var(--cream-70)}
+.programme{
+  display:grid;grid-template-columns:1.18fr .82fr;gap:72px;align-items:center;
+  padding:68px 0;border-top:1px solid var(--line-dark);
+}
+.programme:last-child{padding-bottom:8px}
+.programme.rev{direction:rtl}
+.programme.rev>*{direction:ltr}
+.programme figure{overflow:hidden;border-radius:6px}
+.programme figure img{
+  width:100%;height:500px;object-fit:cover;
+  filter:grayscale(32%) contrast(1.05);
+  transition:filter .7s ease,transform .7s ease;
+}
+.programme:hover figure img{filter:grayscale(0%);transform:scale(1.025)}
+.programmes .caption{color:var(--cream-70);border-left-color:rgba(237,230,212,.3)}
+.programmes .caption b{color:var(--cream)}
+.programme .no{font-family:"Fraunces",serif;font-style:italic;font-size:16px;color:var(--amber-bright)}
+.programme h3{
+  font-family:"Fraunces",serif;font-weight:400;
+  font-size:clamp(30px,3.6vw,44px);line-height:1.1;letter-spacing:-.01em;
+  margin:14px 0 18px;
+}
+.programme .body p{color:rgba(237,230,212,.84);max-width:47ch;font-size:16px}
+.programme .body p+p{margin-top:14px}
+.facts{display:flex;gap:44px;margin-top:30px;padding-top:24px;border-top:1px solid var(--line-dark)}
+.facts div b{font-family:"Fraunces",serif;font-weight:500;font-size:23px;display:block;line-height:1.15}
+.facts div span{font-size:10.5px;font-weight:800;letter-spacing:.17em;text-transform:uppercase;color:var(--cream-70)}
+@media(max-width:900px){
+  .programme{grid-template-columns:1fr;gap:30px;padding:52px 0}
+  .programme figure img{height:340px}
+}
+
+/* story */
+.story{display:grid;grid-template-columns:.88fr 1.12fr;gap:76px;align-items:center}
+.story figure{overflow:hidden;border-radius:6px}
+.story figure img{width:100%;height:600px;object-fit:cover;filter:grayscale(18%) contrast(1.03)}
+blockquote{
+  font-family:"Fraunces",serif;font-weight:300;
+  font-size:clamp(27px,3.5vw,42px);line-height:1.28;letter-spacing:-.012em;
+  margin-top:24px;
+}
+blockquote em{font-style:italic;color:var(--amber)}
+.story .context{margin-top:26px;font-size:16px;color:var(--ink-2);max-width:52ch}
+.attr{margin-top:30px;padding-top:22px;border-top:1px solid var(--line)}
+.attr b{font-size:13px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+.attr span{display:block;margin-top:5px;font-size:14px;color:var(--muted)}
+@media(max-width:900px){
+  .story{grid-template-columns:1fr;gap:36px}
+  .story figure img{height:420px}
+}
+
+/* where the money goes */
+.money{background:var(--bone);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.money-grid{display:grid;grid-template-columns:1fr 1fr;gap:76px;align-items:start}
+.ledger{border-top:1px solid var(--ink)}
+.ledger-row{
+  display:grid;grid-template-columns:64px 1fr;gap:20px;
+  padding:26px 0;border-bottom:1px solid var(--line);align-items:baseline;
+}
+.ledger-row .step{font-family:"Fraunces",serif;font-style:italic;font-size:16px;color:var(--amber)}
+.ledger-row h3{font-family:"Fraunces",serif;font-weight:500;font-size:23px;line-height:1.2;margin-bottom:7px}
+.ledger-row p{font-size:14.5px;color:var(--ink-2);max-width:48ch}
+.money-aside{
+  background:var(--deep);color:var(--cream);border-radius:22px;padding:38px 36px;
+  position:sticky;top:110px;
+}
+.money-aside .eyebrow{color:var(--amber-bright)}
+.money-aside h3{
+  font-family:"Fraunces",serif;font-weight:400;font-size:31px;line-height:1.18;margin:16px 0 14px;
+}
+.money-aside h3 em{font-style:italic;color:var(--amber-bright)}
+.money-aside p{color:rgba(237,230,212,.84);font-size:15.5px}
+.money-aside ul{list-style:none;margin-top:24px;border-top:1px solid var(--line-dark)}
+.money-aside li{
+  padding:15px 0;border-bottom:1px solid var(--line-dark);
+  font-size:14.5px;display:flex;justify-content:space-between;gap:18px;
+}
+.money-aside li span{color:var(--cream-70);text-align:right}
+.money-aside .btn{margin-top:28px;width:100%}
+@media(max-width:960px){
+  .money-grid{grid-template-columns:1fr;gap:48px}
+  .money-aside{position:static}
+}
+
+/* transparency strip */
+.trust{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--ink)}
+.trust-cell{padding:34px 30px 10px 0;border-right:1px solid var(--line)}
+.trust-cell:last-child{border-right:0}
+.trust-cell .no{font-family:"Fraunces",serif;font-style:italic;color:var(--amber);font-size:15px}
+.trust-cell h3{font-family:"Fraunces",serif;font-weight:500;font-size:23px;margin:14px 0 10px;line-height:1.2}
+.trust-cell p{font-size:14.5px;color:var(--ink-2)}
+@media(max-width:860px){
+  .trust{grid-template-columns:1fr}
+  .trust-cell{border-right:0;border-bottom:1px solid var(--line);padding-bottom:28px}
+}
+
+/* final */
+.final{background:var(--deep);color:var(--cream);text-align:center;padding:136px 0 124px;position:relative;overflow:hidden}
+.final .eyebrow{justify-content:center;color:var(--amber-bright)}
+.final .eyebrow::after{content:"";width:34px;height:1px;background:currentColor}
+.final h2{
+  font-family:"Fraunces",serif;font-weight:400;
+  font-size:clamp(38px,5.4vw,68px);line-height:1.06;letter-spacing:-.015em;
+  max-width:19ch;margin:22px auto 22px;
+}
+.final h2 em{font-style:italic;font-weight:300;color:var(--amber-bright)}
+.final p{color:rgba(237,230,212,.84);max-width:560px;margin:0 auto;font-size:16.5px}
+.final .cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:40px}
+.final .hindi{margin-top:34px}
+
+footer{background:var(--deep);color:var(--cream-70);border-top:1px solid var(--line-dark);padding:38px 0 118px;font-size:13.5px}
+.frow{display:flex;justify-content:space-between;gap:22px;flex-wrap:wrap}
+footer .flogo{font-family:"Fraunces",serif;font-size:19px;font-weight:600;color:var(--cream)}
+footer .flogo small{display:block;font-family:"Manrope",sans-serif;font-size:9px;font-weight:800;letter-spacing:.3em;text-transform:uppercase;opacity:.7;margin-top:3px}
+
+/* mobile dock */
+.dock{
+  position:fixed;left:14px;right:14px;bottom:14px;z-index:70;
+  display:none;gap:10px;
+}
+.dock a{
+  flex:1;text-align:center;padding:17px 10px;border-radius:999px;
+  font-weight:800;font-size:15px;line-height:1;
+  box-shadow:0 18px 36px -14px rgba(0,0,0,.5);
+}
+.dock .d-donate{background:var(--amber);color:#fff}
+.dock .d-vol{background:var(--cream);color:var(--ink);border:1px solid var(--line)}
+@media(max-width:820px){
+  .dock{display:flex}
+  section{padding:80px 0}
+  .final{padding:96px 0 88px}
+}
+
+/* scroll reveal */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .85s ease,transform .85s cubic-bezier(.22,.61,.21,1)}
+.reveal.in{opacity:1;transform:none}
+.reveal.d1{transition-delay:.1s}
+.reveal.d2{transition-delay:.2s}
+@media(prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<header id="siteHeader">
+  <div class="wrap hrow">
+    <a class="logo" href="#top">Sanatan Yuva<small>Samajik Sanstha &middot; Rajasthan</small></a>
+    <nav class="main" aria-label="Main">
+      <a href="#work">Our Work</a>
+      <a href="#story">Stories</a>
+      <a href="#money">Where It Goes</a>
+      <a href="#trust">Transparency</a>
+    </nav>
+    <a class="btn btn-header" href="#give">Donate</a>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<div class="hero" id="top">
+  <div class="hero-media">
+    <img id="heroImg" src="https://syssngo.com/web_assets/images/causes/grid-img-1.jpg" alt="Families collecting clean water at a Sanstha programme site in Rajasthan">
+  </div>
+  <div class="wrap hero-inner">
+    <div>
+      <div class="eyebrow">Clean water &middot; Education &middot; Women's health</div>
+      <h1>Dignity is not charity. <em>It is a right.</em></h1>
+      <p class="mission"><strong>Sanatan Yuva Samajik Sanstha brings clean water, education and women's health support to families across Rajasthan</strong> — delivered quietly, reported honestly, and built to last beyond a single donation.</p>
+      <div class="hindi">सनातन युवा सामाजिक संस्था</div>
+      <div class="hero-meta">
+        <div><b>Four</b><span>Active programmes</span></div>
+        <div><b>UPI</b><span>Give in a minute</span></div>
+        <div><b>WhatsApp</b><span>Receipt &amp; report</span></div>
+      </div>
+      <p class="caption"><b>Photograph:</b> from the Sanstha's own published work — clean water access for rural families in Rajasthan. Every photograph on this page is theirs. No stock imagery.</p>
+    </div>
+
+    <!-- donation card, first screen -->
+    <aside class="donate-card" id="give" aria-label="Donate">
+      <h2>Give once, or stand with us monthly.</h2>
+      <p class="sub">Pick an amount. We will show you exactly what it is for, and send your receipt and a short report on WhatsApp.</p>
+
+      <div class="toggle" role="group" aria-label="Donation frequency">
+        <button type="button" id="freqOnce" aria-pressed="true">Give once</button>
+        <button type="button" id="freqMonthly" aria-pressed="false">Monthly</button>
+      </div>
+
+      <div class="amounts" id="amounts">
+        <button type="button" class="amt" data-amount="251"><b>₹251</b><span>Shagun</span></button>
+        <button type="button" class="amt sel" data-amount="501"><b>₹501</b><span>Learning kit</span></button>
+        <button type="button" class="amt" data-amount="1001"><b>₹1,001</b><span>Clean water</span></button>
+      </div>
+
+      <div class="custom-row" id="customRow">
+        <label for="customAmount">₹</label>
+        <input id="customAmount" type="number" inputmode="numeric" min="1" placeholder="Another amount">
+        <span class="per" id="customPer">one time</span>
+      </div>
+
+      <p class="outcome" id="outcome" aria-live="polite"></p>
+
+      <button type="button" class="give-btn" id="giveBtn">Give ₹501 once</button>
+      <p class="give-note">Pay securely by <b>UPI</b>. Receipt and a short report of how your amount was used arrive on <b>WhatsApp</b>. Monthly giving can be paused or stopped anytime.</p>
+    </aside>
+  </div>
+</div>
+
+<div class="marquee" aria-hidden="true"><div class="mtrack" id="mtrack"></div></div>
+
+<!-- ================= PROMISES ================= -->
+<section>
+  <div class="wrap">
+    <div class="shead reveal">
+      <div>
+        <div class="eyebrow">What we stand on</div>
+        <h2 class="title">Four promises, <em>kept in public.</em></h2>
+      </div>
+      <p>Most charity websites ask for trust. We would rather show the work, the people and the paperwork — then let you decide.</p>
+    </div>
+    <div class="promises">
+      <article class="promise reveal">
+        <div class="no">No. 01</div>
+        <h3>Clean water first</h3>
+        <p>Safe drinking water where sources run dry — because health, school and work all begin with water.</p>
+      </article>
+      <article class="promise reveal d1">
+        <div class="no">No. 02</div>
+        <h3>Education that stays</h3>
+        <p>Learning support for children whose families cannot buy their way out of poverty.</p>
+      </article>
+      <article class="promise reveal d2">
+        <div class="no">No. 03</div>
+        <h3>Women's health, with respect</h3>
+        <p>Shagun and Sanjeevani support for mothers — care without shame, help without conditions.</p>
+      </article>
+      <article class="promise reveal d2">
+        <div class="no">No. 04</div>
+        <h3>Every rupee accounted</h3>
+        <p>Registration, reports and receipts published openly, so partners never have to wonder.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROGRAMMES ================= -->
+<section class="programmes" id="work">
+  <div class="wrap">
+    <div class="shead reveal">
+      <div>
+        <div class="eyebrow">Our work</div>
+        <h2 class="title">Real programmes. <em>Real photographs.</em></h2>
+      </div>
+      <p>A short photo essay from the Sanstha's own published work. No stock imagery, no invented numbers, no borrowed faces.</p>
+    </div>
+
+    <article class="programme reveal">
+      <div>
+        <figure><img src="https://syssngo.com/web_assets/images/causes/grid-img-1.jpg" alt="Clean water programme in a Rajasthan village" loading="lazy"></figure>
+        <p class="caption"><b>Programme 01 — Clean water.</b> The Sanstha's published photograph from its water-access work in rural Rajasthan.</p>
+      </div>
+      <div class="body">
+        <div class="no">Programme 01</div>
+        <h3>Clean water for dry villages</h3>
+        <p>When water is hours away, everything else stops — school, work, health. A mother walks, a daughter misses class, a family drinks whatever it finds.</p>
+        <p>We bring safe water closer to home, and we stay responsible for maintaining what we build.</p>
+        <div class="facts">
+          <div><b>Daily</b><span>Water access</span></div>
+          <div><b>Local</b><span>Maintenance</span></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="programme rev reveal">
+      <div>
+        <figure><img src="https://syssngo.com/web_assets/images/causes/grid-img-3.jpg" alt="Children in the Sanstha's education programme" loading="lazy"></figure>
+        <p class="caption"><b>Programme 02 — Education.</b> The Sanstha's published photograph from its learning-support work with children.</p>
+      </div>
+      <div class="body">
+        <div class="no">Programme 02</div>
+        <h3>Education beyond the classroom</h3>
+        <p>Books, mentoring and digital access for children who are the first in their families to dream in a different direction.</p>
+        <p>Support continues through the school year, not just on the day a photograph is taken.</p>
+        <div class="facts">
+          <div><b>First-gen</b><span>Learners</span></div>
+          <div><b>Digital</b><span>Literacy</span></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="programme reveal">
+      <div>
+        <figure><img src="https://syssngo.com/web_assets/images/causes/grid-img-2.jpg" alt="Women supported through the Shagun and Sanjeevani programmes" loading="lazy"></figure>
+        <p class="caption"><b>Programme 03 — Women's health.</b> The Sanstha's published photograph from its Shagun and Sanjeevani work with mothers.</p>
+      </div>
+      <div class="body">
+        <div class="no">Programme 03</div>
+        <h3>Shagun &amp; Sanjeevani — mothers first</h3>
+        <p>Support through pregnancy and early motherhood, when a small amount of help, given at the right time, changes two lives at once.</p>
+        <p>Given with respect, in the mother's own name, without conditions attached.</p>
+        <div class="facts">
+          <div><b>Mothers</b><span>Supported</span></div>
+          <div><b>Newborns</b><span>Protected</span></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="programme rev reveal">
+      <div>
+        <figure><img src="https://syssngo.com/web_assets/images/causes/grid-img-4.jpg" alt="Young volunteers and community members at a Sanstha programme" loading="lazy"></figure>
+        <p class="caption"><b>Programme 04 — Youth seva.</b> The Sanstha's published photograph of community and youth volunteers at work.</p>
+      </div>
+      <div class="body">
+        <div class="no">Programme 04</div>
+        <h3>Youth who serve their own</h3>
+        <p>Young volunteers from the same towns and villages they serve — because change lasts when it belongs to the community, not to visitors.</p>
+        <p>Seva here is not an event. It is a habit the next generation inherits.</p>
+        <div class="facts">
+          <div><b>Youth</b><span>Volunteers</span></div>
+          <div><b>Local</b><span>Leadership</span></div>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ================= STORY ================= -->
+<section id="story">
+  <div class="wrap story">
+    <div class="reveal">
+      <figure><img src="https://syssngo.com/uploads/1767021177_548702.jpg" alt="Neha Sharma, Shagun Yojna beneficiary, Bikaner" loading="lazy"></figure>
+      <p class="caption"><b>Neha Sharma, Bikaner.</b> Beneficiary of the Sanstha's Shagun Yojna. Photograph published by the Sanstha.</p>
+    </div>
+    <div class="reveal d1">
+      <div class="eyebrow">Beneficiary story</div>
+      <blockquote>"The help reached us when we had stopped expecting it from anyone. <em>That is something a mother does not forget."</em></blockquote>
+      <p class="context">Neha Sharma of Bikaner received support under the Shagun Yojna during one of the hardest seasons of her family's life. Her story is the reason this page exists: help that arrives on time, in a person's own name, with their dignity intact.</p>
+      <div class="attr">
+        <b>Neha Sharma</b>
+        <span>Shagun Yojna beneficiary &middot; Bikaner, Rajasthan</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WHERE THE MONEY GOES ================= -->
+<section class="money" id="money">
+  <div class="wrap">
+    <div class="shead reveal">
+      <div>
+        <div class="eyebrow">Where the money goes</div>
+        <h2 class="title">Follow your rupee, <em>step by step.</em></h2>
+      </div>
+      <p>No vague claims and no invented percentages. Here is the exact path a donation takes, from your UPI app to a family in Rajasthan — and back to you as proof.</p>
+    </div>
+
+    <div class="money-grid">
+      <div class="ledger reveal">
+        <div class="ledger-row">
+          <div class="step">Step 01</div>
+          <div>
+            <h3>You give by UPI</h3>
+            <p>Choose once or monthly, pick an amount, pay in under a minute. No account to create, no form to fill, no phone calls afterwards asking for more.</p>
+          </div>
+        </div>
+        <div class="ledger-row">
+          <div class="step">Step 02</div>
+          <div>
+            <h3>It is recorded against a programme</h3>
+            <p>Your amount is entered against the programme it belongs to — water, education, Shagun and Sanjeevani, or youth seva — so it can be traced, not pooled into fog.</p>
+          </div>
+        </div>
+        <div class="ledger-row">
+          <div class="step">Step 03</div>
+          <div>
+            <h3>The work happens on the ground</h3>
+            <p>Local volunteers and the Sanstha's team deliver the support in the family's own town or village, in the beneficiary's own name.</p>
+          </div>
+        </div>
+        <div class="ledger-row">
+          <div class="step">Step 04</div>
+          <div>
+            <h3>You receive proof</h3>
+            <p>Your receipt and a short report of how the amount was used arrive on WhatsApp. Questions get answered by a human, not a ticket number.</p>
+          </div>
+        </div>
+        <div class="ledger-row">
+          <div class="step">Step 05</div>
+          <div>
+            <h3>It stays on the public record</h3>
+            <p>Programme reports with photographs and amounts are published as work completes — what was promised, what was spent, what remains.</p>
+          </div>
+        </div>
+      </div>
+
+      <aside class="money-aside reveal d1">
+        <div class="eyebrow">What your amount does</div>
+        <h3>Small amounts, <em>named outcomes.</em></h3>
+        <p>Every preset amount on this page is tied to a concrete piece of work, so you know what you are funding before you pay.</p>
+        <ul>
+          <li><b>₹251</b><span>Shagun support for one mother</span></li>
+          <li><b>₹501</b><span>A learning kit for one child</span></li>
+          <li><b>₹1,001</b><span>Clean-water support for a family</span></li>
+          <li><b>Monthly</b><span>The same help, planned instead of pleaded for</span></li>
+        </ul>
+        <a class="btn btn-cream" href="#give">Choose your amount</a>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TRANSPARENCY ================= -->
+<section id="trust">
+  <div class="wrap">
+    <div class="shead reveal">
+      <div>
+        <div class="eyebrow">Transparency</div>
+        <h2 class="title">Trust is a document, <em>not a slogan.</em></h2>
+      </div>
+      <p>Donors and CSR partners verify before they give. Everything they need should sit here, one tap away, in plain language.</p>
+    </div>
+    <div class="trust">
+      <article class="trust-cell reveal">
+        <div class="no">No. 01</div>
+        <h3>Registration, published</h3>
+        <p>Trust registration and compliance documents listed openly on the site — not hidden behind a phone call or a visit to an office.</p>
+      </article>
+      <article class="trust-cell reveal d1">
+        <div class="no">No. 02</div>
+        <h3>Reports, not claims</h3>
+        <p>Programme reports with photographs and amounts, updated as work completes. What was promised, what was spent, what remains.</p>
+      </article>
+      <article class="trust-cell reveal d2">
+        <div class="no">No. 03</div>
+        <h3>A human answers</h3>
+        <p>One WhatsApp number, answered by the team. A question about your donation gets a reply from a person who knows the work.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FINAL ================= -->
+<section class="final">
+  <div class="wrap reveal">
+    <div class="eyebrow">Join the work</div>
+    <h2>Give once. <em>Or stand with us every month.</em></h2>
+    <p>Monthly givers let the Sanstha plan instead of plead. Volunteers give the other currency — time, in their own towns, for their own people.</p>
+    <div class="cta">
+      <a class="btn btn-cream" href="#give">Donate with UPI</a>
+      <a class="btn btn-ghost" href="#work">Volunteer</a>
+    </div>
+    <div class="hindi">सनातन युवा सामाजिक संस्था &middot; राजस्थान</div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap frow">
+    <div class="flogo">Sanatan Yuva<small>Samajik Sanstha &middot; Rajasthan</small></div>
+    <div>Clean water &middot; Education &middot; Women's health &middot; Youth seva</div>
+    <div>Concept redesign by GrowthDesk, using the Sanstha's published photographs.</div>
+  </div>
+</footer>
+
+<div class="dock">
+  <a class="d-donate" href="#give">Donate</a>
+  <a class="d-vol" href="#work">Volunteer</a>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* marquee */
+  var words = ["Clean water","Education","Women's health","Shagun & Sanjeevani","Digital literacy","Youth seva","Open books"];
+  var half = words.map(function(w){ return "<span>" + w + "</span><i aria-hidden=\"true\">&middot;</i>"; }).join("");
+  document.getElementById("mtrack").innerHTML = half + half;
+
+  /* header state */
+  var header = document.getElementById("siteHeader");
+  function onScrollHeader(){
+    if (window.scrollY > window.innerHeight * 0.72) header.classList.add("scrolled");
+    else header.classList.remove("scrolled");
+  }
+  window.addEventListener("scroll", onScrollHeader, {passive:true});
+  onScrollHeader();
+
+  /* hero parallax */
+  var heroImg = document.getElementById("heroImg");
+  var ticking = false;
+  function parallax(){
+    var y = window.scrollY;
+    if (y < window.innerHeight * 1.2) {
+      heroImg.style.transform = "translateY(" + (y * 0.16) + "px)";
+    }
+    ticking = false;
+  }
+  window.addEventListener("scroll", function(){
+    if (!ticking) { window.requestAnimationFrame(parallax); ticking = true; }
+  }, {passive:true});
+  parallax();
+
+  /* scroll reveal */
+  var revealEls = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if (entry.isIntersecting) {
+          entry.target.classList.add("in");
+          io.unobserve(entry.target);
+        }
+      });
+    }, {threshold: 0.12, rootMargin: "0px 0px -6% 0px"});
+    revealEls.forEach(function(el){ io.observe(el); });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add("in"); });
+  }
+
+  /* ---------- donation card logic ---------- */
+  var OUTCOMES = {
+    "251":  {once:"<b>₹251, given once,</b> provides Shagun support for one mother — help that arrives in her own name, at the moment she needs it most.",
+             monthly:"<b>₹251 every month</b> means one mother receives Shagun support, month after month, without the Sanstha having to ask again."},
+    "501":  {once:"<b>₹501, given once,</b> puts a learning kit in one child's hands — books and materials that stay with them through the school year.",
+             monthly:"<b>₹501 every month</b> keeps one child's learning supported all year — books, materials and mentoring, planned instead of pleaded for."},
+    "1001": {once:"<b>₹1,001, given once,</b> supports clean-water access for a family — safe water close to home, maintained by local hands.",
+             monthly:"<b>₹1,001 every month</b> keeps clean water flowing for a family and funds the maintenance that makes it last."}
+  };
+
+  var state = { frequency: "once", amount: 501, custom: false };
+
+  var freqOnceBtn = document.getElementById("freqOnce");
+  var freqMonthlyBtn = document.getElementById("freqMonthly");
+  var amountBtns = Array.prototype.slice.call(document.querySelectorAll(".amt"));
+  var customRow = document.getElementById("customRow");
+  var customInput = document.getElementById("customAmount");
+  var customPer = document.getElementById("customPer");
+  var outcomeEl = document.getElementById("outcome");
+  var giveBtn = document.getElementById("giveBtn");
+
+  function formatINR(n){
+    return "₹" + Number(n).toLocaleString("en-IN");
+  }
+
+  function render(){
+    var monthly = state.frequency === "monthly";
+    freqOnceBtn.setAttribute("aria-pressed", monthly ? "false" : "true");
+    freqMonthlyBtn.setAttribute("aria-pressed", monthly ? "true" : "false");
+    customPer.textContent = monthly ? "per month" : "one time";
+    customRow.classList.toggle("sel", state.custom);
+
+    amountBtns.forEach(function(btn){
+      btn.classList.toggle("sel", !state.custom && Number(btn.dataset.amount) === state.amount);
+    });
+
+    if (state.custom) {
+      var v = parseInt(customInput.value, 10);
+      if (v && v > 0) {
+        outcomeEl.innerHTML = monthly
+          ? "<b>" + formatINR(v) + " every month</b> goes to the programme where it is needed most — water, education, or a mother's support — with a receipt and report on WhatsApp."
+          : "<b>" + formatINR(v) + ", given once,</b> goes to the programme where it is needed most — water, education, or a mother's support — with a receipt and report on WhatsApp.";
+        giveBtn.textContent = monthly ? "Give " + formatINR(v) + " monthly" : "Give " + formatINR(v) + " once";
+      } else {
+        outcomeEl.innerHTML = "<b>Enter any amount.</b> It goes to the programme where it is needed most, and you receive a receipt and a short report on WhatsApp.";
+        giveBtn.textContent = monthly ? "Give monthly" : "Give once";
+      }
+    } else {
+      var copy = OUTCOMES[String(state.amount)];
+      outcomeEl.innerHTML = monthly ? copy.monthly : copy.once;
+      giveBtn.textContent = monthly
+        ? "Give " + formatINR(state.amount) + " monthly"
+        : "Give " + formatINR(state.amount) + " once";
+    }
+  }
+
+  freqOnceBtn.addEventListener("click", function(){ state.frequency = "once"; render(); });
+  freqMonthlyBtn.addEventListener("click", function(){ state.frequency = "monthly"; render(); });
+
+  amountBtns.forEach(function(btn){
+    btn.addEventListener("click", function(){
+      state.amount = Number(btn.dataset.amount);
+      state.custom = false;
+      customInput.value = "";
+      render();
+    });
+  });
+
+  customInput.addEventListener("input", function(){
+    state.custom = customInput.value.trim() !== "";
+    render();
+  });
+  customInput.addEventListener("focus", function(){
+    if (customInput.value.trim() !== "") { state.custom = true; render(); }
+  });
+
+  giveBtn.addEventListener("click", function(){
+    /* Concept build: wire this to the Sanstha's UPI payment link / QR flow. */
+    giveBtn.textContent = "Opening secure UPI payment…";
+    setTimeout(render, 1600);
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
